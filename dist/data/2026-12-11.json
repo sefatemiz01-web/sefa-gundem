@@ -1,0 +1,3349 @@
+{
+  "date": "2026-12-11",
+  "updatedAt": "2026-12-11T06:10:19.902233+03:00",
+  "feeds": [
+    {
+      "name": "TRT Haber",
+      "url": "https://www.trthaber.com/sondakika.rss",
+      "ok": true,
+      "count": 48
+    },
+    {
+      "name": "BBC Türkçe",
+      "url": "https://feeds.bbci.co.uk/turkce/rss.xml",
+      "ok": true,
+      "count": 10
+    },
+    {
+      "name": "DW Türkçe",
+      "url": "https://rss.dw.com/rdf/rss-tur-all",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Google Haberler · Türkiye hükümet Cumhurbaşkanı bakan açıklama",
+      "url": "https://news.google.com/rss/search?q=T%C3%BCrkiye+h%C3%BCk%C3%BCmet+Cumhurba%C5%9Fkan%C4%B1+bakan+a%C3%A7%C4%B1klama+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 26
+    },
+    {
+      "name": "Google Haberler · TBMM meclis siyasi parti seçim",
+      "url": "https://news.google.com/rss/search?q=TBMM+meclis+siyasi+parti+se%C3%A7im+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 2
+    },
+    {
+      "name": "Google Haberler · Türkiye ekonomi politikası enflasyon bütçe",
+      "url": "https://news.google.com/rss/search?q=T%C3%BCrkiye+ekonomi+politikas%C4%B1+enflasyon+b%C3%BCt%C3%A7e+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 18
+    },
+    {
+      "name": "Google Haberler · Türkiye önemli gelişmeler",
+      "url": "https://news.google.com/rss/search?q=T%C3%BCrkiye+%C3%B6nemli+geli%C5%9Fmeler+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 11
+    },
+    {
+      "name": "Google Haberler · dünya uluslararası siyaset diplomasi savaş",
+      "url": "https://news.google.com/rss/search?q=d%C3%BCnya+uluslararas%C4%B1+siyaset+diplomasi+sava%C5%9F+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 1
+    },
+    {
+      "name": "Google Haberler · \"Zafer Partisi\"",
+      "url": "https://news.google.com/rss/search?q=%22Zafer+Partisi%22+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 69
+    },
+    {
+      "name": "Google Haberler · \"Ümit Özdağ\"",
+      "url": "https://news.google.com/rss/search?q=%22%C3%9Cmit+%C3%96zda%C4%9F%22+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 44
+    },
+    {
+      "name": "Google Haberler · \"Zafer Partisi\" yönetici eleştiri iddia faaliyet",
+      "url": "https://news.google.com/rss/search?q=%22Zafer+Partisi%22+y%C3%B6netici+ele%C5%9Ftiri+iddia+faaliyet+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Google Haberler · \"Mehmet Harun Yüksel\"",
+      "url": "https://news.google.com/rss/search?q=%22Mehmet+Harun+Y%C3%BCksel%22+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Google Haberler · \"Fazılcan Yurt\"",
+      "url": "https://news.google.com/rss/search?q=%22Faz%C4%B1lcan+Yurt%22+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 0
+    },
+    {
+      "name": "Google Haberler · \"Akın Köstemir\"",
+      "url": "https://news.google.com/rss/search?q=%22Ak%C4%B1n+K%C3%B6stemir%22+when%3A1d&hl=tr&gl=TR&ceid=TR%3Atr",
+      "ok": true,
+      "count": 0
+    }
+  ],
+  "items": [
+    {
+      "id": "ad0e1e97ee5fdd0cb3ae",
+      "title": "Ümit Özdağ Bursa'ya geliyor - Olay Gazetesi Bursa",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2Z1FOblJLc1N1cmlWZU8wckkwOVBjVUdmOG45N3hlRUdWXzJnckZTZ3IzRTNPVlBiaXJsQ1ZrdjkyYUdPOXBFOVM5MTJSSTBMLTBoejVwZGVZZm5jU0tqYTRCZWozcU5yc3fSAXJBVV95cUxQaWtnNmE5Wk1xRjhnOEowUGtkLTI0VFl0MUp4NUpnNmZJYllyQU1lZUI0ZGJSbWZiblE1SUluVFN0TUxROEpWYjRnU09aY1F3VHJKV3hPbHNEajFTT3VDc3JRSmk1NklyOTk5a1NyVlhCc1E?oc=5",
+      "published": "2026-12-11T05:15:06+03:00",
+      "source": "Olay Gazetesi Bursa",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Olay Gazetesi Bursa",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2Z1FOblJLc1N1cmlWZU8wckkwOVBjVUdmOG45N3hlRUdWXzJnckZTZ3IzRTNPVlBiaXJsQ1ZrdjkyYUdPOXBFOVM5MTJSSTBMLTBoejVwZGVZZm5jU0tqYTRCZWozcU5yc3fSAXJBVV95cUxQaWtnNmE5Wk1xRjhnOEowUGtkLTI0VFl0MUp4NUpnNmZJYllyQU1lZUI0ZGJSbWZiblE1SUluVFN0TUxROEpWYjRnU09aY1F3VHJKV3hPbHNEajFTT3VDc3JRSmk1NklyOTk5a1NyVlhCc1E?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "9cf4207e34cc5da5c39b",
+      "title": "Erdoğan’ın külliye projesine destek verdiği Müderrisoğlu, TÜGVA’nın eski başkanı Eminoğlu ile görüştü",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZURQczNPY2RKQTU2dExfclBwUHBxQ1gydzQ0T2ZiUW5QOWdoREIyUkdLS2xYc2IzZHlvQjdnYVVUaHdhd3QxZmlhS19fSTczdmRYd29paXBWQjQ2a293UFJsNDdUVGZVOFhDdGR5QWw0cGhiaGxsZm1pQUdDMVV6TkRGUnQ3SkJvVEJ2X2hMQVpuU1BNbTE5bWxpY2JQX2pFbnRCbVV2TzVsYXVwNno1dkRGT0R2UGhfQmtnd25CaHpRb283NVJocTFZaUdRVi1hLVQzLXNleXlNMWN5Y0JV?oc=5",
+      "published": "2026-12-11T04:00:00+03:00",
+      "source": "Cumhuriyet",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Cumhuriyet",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZURQczNPY2RKQTU2dExfclBwUHBxQ1gydzQ0T2ZiUW5QOWdoREIyUkdLS2xYc2IzZHlvQjdnYVVUaHdhd3QxZmlhS19fSTczdmRYd29paXBWQjQ2a293UFJsNDdUVGZVOFhDdGR5QWw0cGhiaGxsZm1pQUdDMVV6TkRGUnQ3SkJvVEJ2X2hMQVpuU1BNbTE5bWxpY2JQX2pFbnRCbVV2TzVsYXVwNno1dkRGT0R2UGhfQmtnd25CaHpRb283NVJocTFZaUdRVi1hLVQzLXNleXlNMWN5Y0JV?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "ae066c3bc6b665fba3c2",
+      "title": "Irak'ta Bağdat-Erbil uzlaşısı ne kadar kalıcı, Türkiye süreci nasıl izliyor?",
+      "url": "https://www.bbc.com/turkce/articles/cw3dgm88zvz9o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T03:46:13+03:00",
+      "source": "BBC Türkçe",
+      "summary": "Irak'ta merkezi hükümet ile Kürdistan Bölgesel Yönetimi (IKBY) arasında petrol gelirleri ve yetki paylaşımı konusunda son haftalarda yaşanan gerilim, ülkede güç dengelerinin yeniden şekillendiği yönündeki tartışmaları gündeme taşıdı. Peki Bağdat ile Erbil arasındaki son gerilim sonrası varılan uzlaşı kalıcı olabilir mi? Türkiye son gelişmeleri nasıl değerlendiriyor?",
+      "summaryLimited": false,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/c97f/live/7e912890-effe-11f1-9413-21c989950c18.jpg",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cw3dgm88zvz9o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "5d9553aee1e1ccf034a4",
+      "title": "Eisenkot'un başbakanlığı Türkiye-İsrail ilişkilerini nasıl etkileyebilir?",
+      "url": "https://www.bbc.com/turkce/articles/cmly7p72880do?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T03:43:51+03:00",
+      "source": "BBC Türkçe",
+      "summary": "Kurduğu koalisyon hükümeti 10 Aralık Perşembe günü İsrail parlamentosundan güvenoyu alan Gadi Eisenkot, İsrail'in yeni başbakanı oldu. Eisenkot'un Türkiye'ye yaklaşımı nasıl? Netanyahu'nun görevden ayrılmasıyla, İsrail-Türkiye ilişkilerinde nasıl gelişmeler beklenebilir? BBC Türkçe'den Berza Şimşek'in haberi.",
+      "summaryLimited": false,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9306/live/248f4c80-f42e-11f1-b924-9d3bb8c76148.jpg",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cmly7p72880do?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "4eba90298661eb7d7054",
+      "title": "Trump: Irak, Türkiye'nin S-400 hava savunma sistemini satın almayı değerlendiriyor",
+      "url": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T03:15:50+03:00",
+      "source": "BBC Türkçe",
+      "summary": "ABD Başkanı Donald Trump 10 Aralık Perşembe günü, Irak'ın Türkiye'nin Rus yapımı S-400 hava savunma sistemlerini satın almayı değerlendirdiğini belirterek, konuyu gelecek hafta Cumhurbaşkanı Recep Tayyip Erdoğan ile görüşeceğini söyledi.",
+      "summaryLimited": true,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/bda4/live/cac89070-f4f6-11f1-8195-9b194497d3ab.jpg",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cm36gy88pgxzo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "997a01b00d620658373a",
+      "title": "İmamoğlu'ndan Bakan Şimşek'e 'uzaylı istilası' yanıtı",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFdHVzVoYUhWdjZQTDdBRml5Qm1lcURIZ19jejY3TjBIRDVTV1E0M2h6UkpqTkEzMk96dHhfem1kM1RLczlOX2cyaWJzQ3ByNzNQU0c2WTZyRGNMeFcwcVpFWmdsbUpqV05TdWFPYnNHMVZNOGNuM3VGbmROSWNvajI3d3JZRVlBUHNSbHVBMFB0bzBjMzlwZTY0bw?oc=5",
+      "published": "2026-12-11T01:33:00+03:00",
+      "source": "Ekonomim",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Ekonomim",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUFdHVzVoYUhWdjZQTDdBRml5Qm1lcURIZ19jejY3TjBIRDVTV1E0M2h6UkpqTkEzMk96dHhfem1kM1RLczlOX2cyaWJzQ3ByNzNQU0c2WTZyRGNMeFcwcVpFWmdsbUpqV05TdWFPYnNHMVZNOGNuM3VGbmROSWNvajI3d3JZRVlBUHNSbHVBMFB0bzBjMzlwZTY0bw?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "3aa7d6ec54d25b81af19",
+      "title": "Temsilcimiz Beşiktaş Almanya deplasmanından puansız dönüyor",
+      "url": "https://www.trthaber.com/haber/gundem/temsilcimiz-besiktas-almanya-deplasmanindan-puansiz-donuyor-966160.html",
+      "published": "2026-12-11T01:05:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Temsilcimiz Beşiktaş, UEFA Avrupa Ligi'nin 6. haftasında deplasmanda Almanya ekibi Bayer Leverkusen'e 40 mağlup oldu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/temsilcimiz-besiktas-almanya-deplasmanindan-puansiz-donuyor-966160.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "42fa38ae49c6b762798e",
+      "title": "İsrail'in yeni hükümetinde kimler yer alıyor?",
+      "url": "https://www.bbc.com/turkce/articles/c3j4rgqvgx19o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T00:54:44+03:00",
+      "source": "BBC Türkçe",
+      "summary": "İsrail'in yeni başbakanı olan Eisenkot, uzun yıllardır ülke siyasetinin en etkili isimlerinden biri olan Binyamin Netanyahu'yu görevden uzaklaştırma hedefi etrafında birleşen, soldan sağa uzanan geniş bir koalisyona liderlik ediyor.",
+      "summaryLimited": true,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/d4a4/live/d7145950-f4e1-11f1-a177-cdd300155b36.jpg",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/c3j4rgqvgx19o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "9a0a9a63adb51af70cba",
+      "title": "Bakan Bayraktar, Nijer Devlet Başkanı Tiani ile görüştü",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3NydTF1NEVKdFV2UlFIVnJPaG9zYThYcXpWOElZTHNUWHhTODhLZDNGT2dEendOTjZaVzNjZFp2Qy1NRFNjNjRPdlZxQkVHUkZVTkdrRTg2TWQzdU5qemJjOXAzUUZIUlhDY1Zyek5YSmVIbXBtQjJoMld4eXdCRnVSbHhNMFlMMUdxYlB6NGJta1QwckZCRA?oc=5",
+      "published": "2026-12-11T00:40:00+03:00",
+      "source": "Habererk.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Habererk.com",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV3NydTF1NEVKdFV2UlFIVnJPaG9zYThYcXpWOElZTHNUWHhTODhLZDNGT2dEendOTjZaVzNjZFp2Qy1NRFNjNjRPdlZxQkVHUkZVTkdrRTg2TWQzdU5qemJjOXAzUUZIUlhDY1Zyek5YSmVIbXBtQjJoMld4eXdCRnVSbHhNMFlMMUdxYlB6NGJta1QwckZCRA?oc=5"
+        },
+        {
+          "name": "Anka Haber",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTnJkQlpCQmtPRFE1T2xVMkFrbmVWVEdsNldRemJyZEt2NnlNcVVGeXo4dWIwYWxjejVhQW9qeDgxRDVKX0g1VWhQamFrU3ROeDJhRzFqai1XSEtMYnJIR044UUxrY1EzaE5aZ1g1MV9KVWlsbHRabGRvRXhibDVuZUVlWDRxNXZsZnR5TVVWMjhLR2h1dUE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "d4476508070e2d0c8f1d",
+      "title": "Prof. Dr. Özdağ'dan asgari ilk yarıya 52 bin TL önerisi",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUpMSEh5WGtHTW5mSEhjalhZTHFRTWZvZ3JFSWxqSWZXblU1V2RTazVEZk5LWTdYbHN2NEdoNE8zWkZzSmthU1lMU1ZaTFBsUE9BbEV0U3pTd3pNTHdHR2hlSGo3a2hHbmVseTV5Nkw3cTlIOE1LLVNsV0R5SUx1ZkNoTGpwbHBmWnFlYUM2VnprZV9yVkgwQ0RFYnlhRkZFUElz?oc=5",
+      "published": "2026-12-11T00:38:33+03:00",
+      "source": "basingazetesi.net",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "basingazetesi.net",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUpMSEh5WGtHTW5mSEhjalhZTHFRTWZvZ3JFSWxqSWZXblU1V2RTazVEZk5LWTdYbHN2NEdoNE8zWkZzSmthU1lMU1ZaTFBsUE9BbEV0U3pTd3pNTHdHR2hlSGo3a2hHbmVseTV5Nkw3cTlIOE1LLVNsV0R5SUx1ZkNoTGpwbHBmWnFlYUM2VnprZV9yVkgwQ0RFYnlhRkZFUElz?oc=5"
+        },
+        {
+          "name": "Ereğli Önder Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWFEzTnY3Y3hQd2dfRU1QT0lsazFmWE50VmpSOVEtNHR1NS1jR3d2NGR1UnFSRDVVQUtEYXowYWxIa1pYcUhKUktzWTVHbDRDamllaXdfOEVDeFBldm9HZXZJVmRrX09nOFBnZ2RmQmpjd1RmVFFfRXFoZy1oN1dCSVZMdGMyYnBOTHE4?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "4657d40da792212ee185",
+      "title": "Fransa Cumhurbaşkanı Macron: Yapay zeka 5'inci savaş çağını başlattı",
+      "url": "https://www.trthaber.com/haber/dunya/fransa-cumhurbaskani-macron-yapay-zeka-5inci-savas-cagini-baslatti-966159.html",
+      "published": "2026-12-11T00:38:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Fransa Cumhurbaşkanı Emmanuel Macron, \"teknolojik devrim\" niteliğindeki yapay zekanın 5. savaş çağını başlattığını söyledi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/fransa-cumhurbaskani-macron-yapay-zeka-5inci-savas-cagini-baslatti-966159.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "684085196ca13345073c",
+      "title": "Bakan Memişoğlu Açıkladı: 11 Yeni Şehir Hastanesi Daha Planlanıyor",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS05qVXd1V3lDM2NBZm9NLUNBOS1GLUJySXh3dmQzRDF0bHI1T3o3ZGJSWTdoRENkRFpKRDMzNmRYZjF3Nk5DZ21NN2taZmE4eU1VLXU3LTZUWGRIRXh6ZG82RWVfN09hYlVhOHJXcVpZR0diT1o3clJ6ZVNCR09OcFJwZ3B1bW5ZNXQtMVpfMDJHQndP?oc=5",
+      "published": "2026-12-11T00:30:27+03:00",
+      "source": "WinAlly",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "WinAlly",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQS05qVXd1V3lDM2NBZm9NLUNBOS1GLUJySXh3dmQzRDF0bHI1T3o3ZGJSWTdoRENkRFpKRDMzNmRYZjF3Nk5DZ21NN2taZmE4eU1VLXU3LTZUWGRIRXh6ZG82RWVfN09hYlVhOHJXcVpZR0diT1o3clJ6ZVNCR09OcFJwZ3B1bW5ZNXQtMVpfMDJHQndP?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b01231295643a19b8254",
+      "title": "ChatGPT felç geçiren 60 yaşındaki adamın hayatını kurtardı",
+      "url": "https://www.trthaber.com/haber/dunya/chatgpt-felc-geciren-60-yasindaki-adamin-hayatini-kurtardi-966158.html",
+      "published": "2026-12-11T00:25:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Bilgisayarındaki teknik bir sorun için yapay zeka sohbet robotu ChatGPT'ye danışan 60 yaşındaki bir adam, yazdığı cümlelerdeki tutarsızlıklar sayesinde geçici felç geçirdiğini öğrendi. Yapay zekanın uyarısıyla acil servise başvuran hasta, erken müdahale sayesinde sağlığına kavuştu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/chatgpt-felc-geciren-60-yasindaki-adamin-hayatini-kurtardi-966158.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "2d27f5c04fd0c914df7c",
+      "title": "Zafer Partisi Genel Başkanı Özdağ, “Asgari ücret 52 bin Tl. olmalı”",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUENDS0l0T09MY2pLY1VGQzNqSER5QW1NenJsdHpjMEpKbzl4SDhHQWMxR3FvVEdOcnFYb3duQVozU1ZrRUdPN1hRV20tSE5MY1RsNVVBbG1ZcUdLWHRHckZZZnVzQ3RKWWFtSnl1dmxRU0xyck42X2dPUlZvRXJPbHR6MXZ5empjcFhtdU4takszZVg3RTItY3JmTl8yc0cta05CVW10clJPYVNVYVE?oc=5",
+      "published": "2026-12-11T00:21:08+03:00",
+      "source": "Tokat Haber 60",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Tokat Haber 60",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUENDS0l0T09MY2pLY1VGQzNqSER5QW1NenJsdHpjMEpKbzl4SDhHQWMxR3FvVEdOcnFYb3duQVozU1ZrRUdPN1hRV20tSE5MY1RsNVVBbG1ZcUdLWHRHckZZZnVzQ3RKWWFtSnl1dmxRU0xyck42X2dPUlZvRXJPbHR6MXZ5empjcFhtdU4takszZVg3RTItY3JmTl8yc0cta05CVW10clJPYVNVYVE?oc=5"
+        },
+        {
+          "name": "Avrupa Gazete",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPdGdmTm5DSHR6aGdHT1UzWGpReVFPWFdZdUlhZXJVcFN3RmtEZ0ROZktvQi1KeFB3UGxXM3Zsa3ZuenpCZGttQkp0TmFndVVLMl85c3ZoUHpqYVR0R2d1b29YWHFxLUJpVVFTWG5ZWU5NWUVhNk1MaTc0VjlrYzF5UXB0V2VfZ2hhUUJSazV4RkFjcnlDalotdFRmUlREQzRFTlM4ckhyOWZIV2c?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "f351efbec239669ecced",
+      "title": "Atama ve görevden alma kararları Resmi Gazete'de",
+      "url": "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-966157.html",
+      "published": "2026-12-11T00:18:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Atama ve görevden alma kararları, Resmi Gazete'de yayımlandı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/atama-ve-gorevden-alma-kararlari-resmi-gazetede-966157.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b833b2e028b50626a186",
+      "title": "Gadi Eisenkot İsrail'in yeni başbakanı oldu",
+      "url": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-11T00:14:12+03:00",
+      "source": "BBC Türkçe",
+      "summary": "İsrail parlamentosu Knesset'te kurduğu koalisyon için güvenoyu alan Gadi Eisenkot, Binyamin Netanyahu'nun yerine geçerek ülkenin yeni başbakanı oldu.",
+      "summaryLimited": true,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/cfdf/live/3e7bb670-f4e1-11f1-a177-cdd300155b36.jpg",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cmqx51gy4n8no?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "a073e228455d53d8c864",
+      "title": "Ümit Özdağ Manisa’ya geliyor!",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xVHJTek9lTzBrSTFtQ2ZLY3dDajNnR0tPUDFkd0NRT3RlMUFvRGNtS0dVZ0lpekU3Y1dJdGRrQTdCV2EyTmN2ZHV1LU44MHVtbURZbHNQZm5fVU51U1kteHJia3VtTG81NV95RnJ6UFY?oc=5",
+      "published": "2026-12-11T00:10:00+03:00",
+      "source": "Manisa Aktif Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Manisa Aktif Haber",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0xVHJTek9lTzBrSTFtQ2ZLY3dDajNnR0tPUDFkd0NRT3RlMUFvRGNtS0dVZ0lpekU3Y1dJdGRrQTdCV2EyTmN2ZHV1LU44MHVtbURZbHNQZm5fVU51U1kteHJia3VtTG81NV95RnJ6UFY?oc=5"
+        },
+        {
+          "name": "https://www.manisahaber.com/",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBXV0VrSlVpNnRNcGRBdkpkamR5UHhIUDNocEprQy1YdWN6Rnl0c2pyVTRjcGE2NWhYcmF2ODIyUXhzX0JtbzNVd2NCVVJZeGY0cUg2TzByNW5QQkp4a3ptX0hfWjduZw?oc=5"
+        },
+        {
+          "name": "Manisa Kulis Haber",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0ydmpxd3NzMEVRTnl1MHFKdnVlN0lLWTYwV2VnSWFQQVlwQnpsc2tLN1BIRkp5ekt0U1lnS2pMbFdfZEhBVVFXU0RmaERPbU5jSUlleXY0WFhkSlRoWGt3T2NWTUJDVU9Xdkh5eXM5UQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b823c050b1d505d41298",
+      "title": "Bakan Uraloğlu'ndan Araç Sahiplerine ve Yolculara Peş Peşe Müjdeler Geldi! Kredi Kartı Komisyonu Tarihe Karışıyor, Ankara-İstanbul Arası 80 Dakikaya İniyor!",
+      "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTnZjZnUxVlhNNjhDc3VTVG14dXNYVE85ZmljdWtMMk1ueG5HbWVwbE01YTZoV0hFWXE0WWFtQkFEN0loT0dZNTlKdXFwOG5BOF9oV0gxTWR5S2Q2eEJlbEJyOEthVzlLYjFvNHNBN3AxWWxTbUZ2QzR0U3A3WHY3aUNabnctV3p5blJwZGxTSEY4czRFRnY5OHRkV1dSNnBwUGh4c2FMU0xkN2Rmc1B5cENMbFU0TldMVVZHYkpBenhYaVpUR3lIVUE4RVBqeldRdzlZSHZiQnhZeWtiNUplaG5HRmk0bzBqTnU5TnduNnMwNmVVelk2cDJNSVJCS2tldWNobUh1Qkk0QXhibGRweUtVdllUTUZ6QXd4ZHB3?oc=5",
+      "published": "2026-12-11T00:05:21+03:00",
+      "source": "Habokado",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Habokado",
+          "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNTnZjZnUxVlhNNjhDc3VTVG14dXNYVE85ZmljdWtMMk1ueG5HbWVwbE01YTZoV0hFWXE0WWFtQkFEN0loT0dZNTlKdXFwOG5BOF9oV0gxTWR5S2Q2eEJlbEJyOEthVzlLYjFvNHNBN3AxWWxTbUZ2QzR0U3A3WHY3aUNabnctV3p5blJwZGxTSEY4czRFRnY5OHRkV1dSNnBwUGh4c2FMU0xkN2Rmc1B5cENMbFU0TldMVVZHYkpBenhYaVpUR3lIVUE4RVBqeldRdzlZSHZiQnhZeWtiNUplaG5HRmk0bzBqTnU5TnduNnMwNmVVelk2cDJNSVJCS2tldWNobUh1Qkk0QXhibGRweUtVdllUTUZ6QXd4ZHB3?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "dc6382f455092dffb333",
+      "title": "YENİ Parti’den Zafer Partisi ve Anahtar Parti’ye Ziyaret",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMEFuVFk2OXpQQWU2QTN0SG9PZ3BTdGhxOHFoOE1BZlJ1VUlacldiODZCTkJZcndBODFmcDBDandRZExSWFZPQjhianMxbEZEMTRQRC02QjFBbFlkMEFRVmhLbnhDUnZaNnRhU1NYUnhrREZqVTNmc2xJbkdLWWtwUG1oamtWTkFuUXpsbHR3?oc=5",
+      "published": "2026-12-11T00:04:00+03:00",
+      "source": "Yalova Gazetesi",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Yalova Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMEFuVFk2OXpQQWU2QTN0SG9PZ3BTdGhxOHFoOE1BZlJ1VUlacldiODZCTkJZcndBODFmcDBDandRZExSWFZPQjhianMxbEZEMTRQRC02QjFBbFlkMEFRVmhLbnhDUnZaNnRhU1NYUnhrREZqVTNmc2xJbkdLWWtwUG1oamtWTkFuUXpsbHR3?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b742b4c2c4580efea727",
+      "title": "Üniversite sınavının kurucusundan yapay zeka çağrısı: Bu sınav artık kaldırılmalı",
+      "url": "https://www.trthaber.com/haber/dunya/universite-sinavinin-kurucusundan-yapay-zeka-cagrisi-bu-sinav-artik-kaldirilmali-966156.html",
+      "published": "2026-12-11T00:02:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Güney Kore üniversite giriş sınavı Suneung'un tasarımcısı Park Dosoon, sınavın ezberciliği bitirme ve üniversite baskısını azaltma hedeflerinde başarısız olduğunu söyleyerek tamamen kaldırılması çağrısı yaptı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/universite-sinavinin-kurucusundan-yapay-zeka-cagrisi-bu-sinav-artik-kaldirilmali-966156.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "6f69cc7a9024e60cfb19",
+      "title": "11 Aralık Tarihte Bugün: Türkiye, Kocaeli ve Dünyada Neler Oldu?",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSF9BWEVXOFpBREx4RVczX29CQTlLV2dNazVVc3VjNEw3T0NXNS1PTEFPUjBVU0ktT2VYOW12c2NRc2lCdk5CemMzSFNkQVNWWV9zNm1EeWRjSXo2Y3N0Nmo5SXlvRTNXQWhoUFV5WV9IV2duSEhDdVpmTjRKWl9XNWlJUGtlVHhSWWdlTEsxNVlpck42bUVBeGZ1OU9WLTZmVTdxZNIBqgFBVV95cUxPcHlmVzZZdGFacWY2Ui1ta2NaSl9Jd1VIMlBfNS0wSTMtYnEtdFZPalhwcVVNa3hMcVdKRjJ3YnpXcXo1STBTdDBTYUFHd1N5RndkelZQVHkzdVZwUUdfd0hyTjhxVEcycGEwUVFGV0N1bk9TT3czdXhMVVBXdzNlYVh5SUI2ZHBDanBUX0JpWUJRcG1NWkJXLWlTcU41bUdIWlFtNzZOcmZadw?oc=5",
+      "published": "2026-12-11T00:00:00+03:00",
+      "source": "Kocaeli Gündem",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "Kocaeli Gündem",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSF9BWEVXOFpBREx4RVczX29CQTlLV2dNazVVc3VjNEw3T0NXNS1PTEFPUjBVU0ktT2VYOW12c2NRc2lCdk5CemMzSFNkQVNWWV9zNm1EeWRjSXo2Y3N0Nmo5SXlvRTNXQWhoUFV5WV9IV2duSEhDdVpmTjRKWl9XNWlJUGtlVHhSWWdlTEsxNVlpck42bUVBeGZ1OU9WLTZmVTdxZNIBqgFBVV95cUxPcHlmVzZZdGFacWY2Ui1ta2NaSl9Jd1VIMlBfNS0wSTMtYnEtdFZPalhwcVVNa3hMcVdKRjJ3YnpXcXo1STBTdDBTYUFHd1N5RndkelZQVHkzdVZwUUdfd0hyTjhxVEcycGEwUVFGV0N1bk9TT3czdXhMVVBXdzNlYVh5SUI2ZHBDanBUX0JpWUJRcG1NWkJXLWlTcU41bUdIWlFtNzZOcmZadw?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "31d9fcc688488d471c51",
+      "title": "Özdağ’dan asgari ücret için net çizgi: 52 bin TL, maliyet yükü işverenle paylaşılmalı",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQazJOYng0b3JmQ0REQ1pnNkVVRWc5T1dHakktUUVHaWNhb2g5SkxrdVkyWGxhb3I0czVja1d0QzU4RE1oZGc1aS01VkRYV252cVliTi11OHBTTVV1QnhWMGlDb1Iwd3FzVHhjeDBidzZ6bzl1Y0ZYOFMtekx4Zjh0amZmdTM1c2JYQlRyQktVaHJXYjkzS3dLcnNWSGVfRDFkd1dUdE96WFNoR3dZREZlRA?oc=5",
+      "published": "2026-12-11T00:00:00+03:00",
+      "source": "etvturkiye.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "etvturkiye.com",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQazJOYng0b3JmQ0REQ1pnNkVVRWc5T1dHakktUUVHaWNhb2g5SkxrdVkyWGxhb3I0czVja1d0QzU4RE1oZGc1aS01VkRYV252cVliTi11OHBTTVV1QnhWMGlDb1Iwd3FzVHhjeDBidzZ6bzl1Y0ZYOFMtekx4Zjh0amZmdTM1c2JYQlRyQktVaHJXYjkzS3dLcnNWSGVfRDFkd1dUdE96WFNoR3dZREZlRA?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "614710a5ea53f815b770",
+      "title": "Netanyahu'nun 4 yıllık hükümeti ardında soykırım ve ırkçı bir sicil bıraktı",
+      "url": "https://www.trthaber.com/haber/dunya/netanyahunun-4-yillik-hukumeti-ardinda-soykirim-ve-irkci-bir-sicil-birakti-966155.html",
+      "published": "2026-12-10T23:49:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İsrail'de iktidarı Yashar Partisi lideri Gadi Eisenkot'a kaybeden Binyamin Netanyahu'nun aşırı sağcı hükümeti, 4 yıl boyunca izlediği politikalar ve düzenlediği saldırılarla, bölgeye istikrarsızlık saçan İsrail'i izolasyona sürükleyen kabarık bir sicil bırakarak görevden ayrıldı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/netanyahunun-4-yillik-hukumeti-ardinda-soykirim-ve-irkci-bir-sicil-birakti-966155.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "a37804437566667fb587",
+      "title": "BM: Gazze'de yağmurlar nedeniyle daha fazla insan ölmeye devam ediyor",
+      "url": "https://www.trthaber.com/haber/dunya/bm-gazzede-yagmurlar-nedeniyle-daha-fazla-insan-olmeye-devam-ediyor-966154.html",
+      "published": "2026-12-10T23:39:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Birleşmiş Milletler BM, Gazze'de devam eden yağmurlar nedeniyle daha fazla insanın ölmeye, yaralanmaya ve yerinden edilmeye devam ettiğini belirterek \"İsrailin yüksek yerler de dahil olmak üzere, Gazze'nin yüzde 65'ine erişimi hala engellediği\" uyarısında bulundu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/bm-gazzede-yagmurlar-nedeniyle-daha-fazla-insan-olmeye-devam-ediyor-966154.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "853e64a31ac192b2689c",
+      "title": "İsrail'de hükümeti kuran Gadi Eisenkot kimdir?",
+      "url": "https://www.bbc.com/turkce/articles/cq3987zm19lgo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T23:33:23+03:00",
+      "source": "BBC Türkçe",
+      "summary": "İsrail'de hükümeti kurmakla görevlendirilen Yashar Partisi lideri Gadi Eisenkot'un beş partili koalisyon hükümeti İsrail Parlamentosu Knesset'te güvenoyu aldı.",
+      "summaryLimited": true,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9574/live/a0336070-d14b-11f1-9eb5-811878e0f07d.jpg",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cq3987zm19lgo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "024a1f8444e412ae3cf6",
+      "title": "Gadi Eisenkot Knesset’ten güvenoyu alarak İsrail’in yeni başbakanı seçildi",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZUpucW1uTUlzX05jbnFBbVREX1I4V0s1U2xGMDZ5UWJ4azZXR0RpSVlldlhDc3lEazdfTDVudnh2RGtQdDctVmk1cHNZNGxBajRTb1dmZ085ZFZhZERXT19hclJKaW95Tk10bktYeFQzbHF3UUhsWTd4VEo2dzBuZnR5QThLeVBwR0N6eGlzcFg5Y2Nwcy1aaWVCeUhoMC1KOE1oaHVKRl8?oc=5",
+      "published": "2026-12-10T23:31:00+03:00",
+      "source": "Nirvana Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Nirvana Haber",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZUpucW1uTUlzX05jbnFBbVREX1I4V0s1U2xGMDZ5UWJ4azZXR0RpSVlldlhDc3lEazdfTDVudnh2RGtQdDctVmk1cHNZNGxBajRTb1dmZ085ZFZhZERXT19hclJKaW95Tk10bktYeFQzbHF3UUhsWTd4VEo2dzBuZnR5QThLeVBwR0N6eGlzcFg5Y2Nwcy1aaWVCeUhoMC1KOE1oaHVKRl8?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "57e3a41a0ae5dc8e8eab",
+      "title": "ABD bütçesi Kasım'da 182,6 milyar dolar açık verdi",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvYzlnTGdOUnRCeDhxUW1LUEJhaGpVZ1FaWUcwdE9UeTRNUTFDc0RZY3N6ZnQxb0RQTXNr?oc=5",
+      "published": "2026-12-10T23:29:04+03:00",
+      "source": "Howl.Link",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBvYzlnTGdOUnRCeDhxUW1LUEJhaGpVZ1FaWUcwdE9UeTRNUTFDc0RZY3N6ZnQxb0RQTXNr?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "451aca0306dc550e1bb1",
+      "title": "İsrail'de Netanyahu dönemi sona erdi: Eisenkot başbakan oldu",
+      "url": "https://www.trthaber.com/haber/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu-966153.html",
+      "published": "2026-12-10T23:19:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İsrail'de Yashar Partisi Başkanı Gadi Eisenkot liderliğindeki koalisyonun Meclis'te güvenoyu almasıyla Binyamin Netanyahu liderliğindeki 4 yıllık aşırı sağcı iktidar son buldu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/israilde-netanyahu-donemi-sona-erdi-eisenkot-basbakan-oldu-966153.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "050a6d27681b2b479fd8",
+      "title": "Karamahmutoğlu: Ekonomi gündemden düşmeyecek",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcGViTm8tUzJxVnN0ZzBmRVFZSjNfMDJJY1AxYkswWkVGLUREajhiS3VxUTBxTkEyWWJTVG56QkZoZ1VoVGE4cUp5ZEdadDd1ZTY4UDdfejJQNi1BUWQ2UjA1LUs5YmxId0NvSkFjeWY3ZnZHWGhyenVIZ3g3WHVXaVJ3TDRzUktnUGc?oc=5",
+      "published": "2026-12-10T23:01:00+03:00",
+      "source": "Habererk.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Habererk.com",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQcGViTm8tUzJxVnN0ZzBmRVFZSjNfMDJJY1AxYkswWkVGLUREajhiS3VxUTBxTkEyWWJTVG56QkZoZ1VoVGE4cUp5ZEdadDd1ZTY4UDdfejJQNi1BUWQ2UjA1LUs5YmxId0NvSkFjeWY3ZnZHWGhyenVIZ3g3WHVXaVJ3TDRzUktnUGc?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "c0f1409a81370370fbee",
+      "title": "Zafer Partisi'nden Fon Dolandırıcılığı Çıkışı! Karamahmutoğlu'nun Sözleri Neden Dikkat Çekti?",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMm9nVW4wX3N1WjV0Mzd1XzROMU8wSXhXbFloeXlMSU1QeEYzS05pZDFHQ09qYnRrMm5VOGVNd3lvX1lrSFNkU2RoU1R3NlV6SUllaUdPdG8zOHM2ZVVxWUsyN3k1bV9IOUdTLXNzZWZZZ0FVRTQweHZaa1lmdnROcW1zQk1tSmlFWlEyWFlWaHc4RzdRZXUwZnFxRDU3eklGYVNjbHhoVVhhOVZSYVRkRExTLThxZWdOU29aX092d2JqMDBaMXd4SWRTMmQ2ckFLdS1N?oc=5",
+      "published": "2026-12-10T22:57:16+03:00",
+      "source": "Afyon Ana Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Afyon Ana Haber",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMm9nVW4wX3N1WjV0Mzd1XzROMU8wSXhXbFloeXlMSU1QeEYzS05pZDFHQ09qYnRrMm5VOGVNd3lvX1lrSFNkU2RoU1R3NlV6SUllaUdPdG8zOHM2ZVVxWUsyN3k1bV9IOUdTLXNzZWZZZ0FVRTQweHZaa1lmdnROcW1zQk1tSmlFWlEyWFlWaHc4RzdRZXUwZnFxRDU3eklGYVNjbHhoVVhhOVZSYVRkRExTLThxZWdOU29aX092d2JqMDBaMXd4SWRTMmQ2ckFLdS1N?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "54e978e48a41c23d742b",
+      "title": "Bakan Şimşek'ten 2027 için iddialı enflasyon tahmini: Hedef yüzde 21",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWm5WeEZ2RDREeXhtdFA5OHBRTzFySWdrbHNwX2ItemE2M25ZeDZqUEhtenJtMm1WbzUxaDdNWWpOLWpoNHBRODJENWxJdFJKMWdYODlBQmdEZUR5R1pnam93RWJmZnJUNVhnQU9hMVFTYUp2YUNINHo2NUxyU1REenBnZlNVZThUcXN4Mm5VQ0tFdURMMjVfNkxuVW0ySk9OM20wTkpyaWo0X00?oc=5",
+      "published": "2026-12-10T22:53:08+03:00",
+      "source": "Havadis",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Havadis",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWm5WeEZ2RDREeXhtdFA5OHBRTzFySWdrbHNwX2ItemE2M25ZeDZqUEhtenJtMm1WbzUxaDdNWWpOLWpoNHBRODJENWxJdFJKMWdYODlBQmdEZUR5R1pnam93RWJmZnJUNVhnQU9hMVFTYUp2YUNINHo2NUxyU1REenBnZlNVZThUcXN4Mm5VQ0tFdURMMjVfNkxuVW0ySk9OM20wTkpyaWo0X00?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "81b95af68b0ebe91dc20",
+      "title": "Zafer Partili Karamahmutoğlu: Zafer Partisi'nin hiçbir zaman gündemden düşürmeyeceği konulardan biri ekonomi ve hayat pahalılığıdır",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPekRDZ2lUWmJLdG1Rb0IycDBaTFJkV3c2NmwwelFZa3d0ZWZwU01kX0t4dlAzS3M1UVc4RGJvR0p0YzhVSmN0MmRkUWk4WjQ0MWVqUTVnMkY3c1llMVNHN3JUdjY3TFZkSHlfS3VabHFoOEpJclpxWmpmcndud1EyM25XLURCSnZOV1JUNVBjQ3JlOGRLNi1VNm5ta29tWDRUSG94R1VGMmFTU0tBM3lrMlMtS2EyeWVSZHk0RlEtSnVEQVFkemM1ZmQ2djBXSzJWLV9Fc0ltbjJvTVIwNGVnN0NsTjJlV3dxMzJQWmJ3?oc=5",
+      "published": "2026-12-10T22:52:07+03:00",
+      "source": "GazeteKalem",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "GazeteKalem",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPekRDZ2lUWmJLdG1Rb0IycDBaTFJkV3c2NmwwelFZa3d0ZWZwU01kX0t4dlAzS3M1UVc4RGJvR0p0YzhVSmN0MmRkUWk4WjQ0MWVqUTVnMkY3c1llMVNHN3JUdjY3TFZkSHlfS3VabHFoOEpJclpxWmpmcndud1EyM25XLURCSnZOV1JUNVBjQ3JlOGRLNi1VNm5ta29tWDRUSG94R1VGMmFTU0tBM3lrMlMtS2EyeWVSZHk0RlEtSnVEQVFkemM1ZmQ2djBXSzJWLV9Fc0ltbjJvTVIwNGVnN0NsTjJlV3dxMzJQWmJ3?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "ef8f70092390d100f72a",
+      "title": "Zafer Partisi Sözcüsü Karamahmutoğlu fon dolandırıcılığını en büyük yolsuzluk saydı",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2I5NkJueWxwUUtFNmgwdENka2QxMFdxdEN0UVFUUy01MHVTV1FVTjN6ZW1xQU95MFA4WjRJbFJXYlRVYWJtOUhpV2hBaldvTkgwR3JCMU9MM1NpMmtPRXB0cDBiaXVzT2JiNUZsRTRJZkRuZ3FlRDRINFlJemZ6ZktGMHdGOTJpeXdERDdFRTllMkNvZVFQMnVGS2NhS2Zr0gGcAUFVX3lxTE5tWWZMdnltQm5mVmFtQVlkb09XY3B5aGwybnM1NG03VFVWenRKMi1XbjYxa1I4dzRkbU12dDZxeVJ6NklFanI4bDMyUlBtNDdlT2s2a2dNWUxMMm91cEtxbUZYYXUzSE9ROFlYRFJPSEQzZXBHdldsLXpDWUZCRkNEazJuVkRRNldKcDRSdDZ3OWVkLVJjdzlMVDVpTw?oc=5",
+      "published": "2026-12-10T22:49:05+03:00",
+      "source": "Son Dakika",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZ2I5NkJueWxwUUtFNmgwdENka2QxMFdxdEN0UVFUUy01MHVTV1FVTjN6ZW1xQU95MFA4WjRJbFJXYlRVYWJtOUhpV2hBaldvTkgwR3JCMU9MM1NpMmtPRXB0cDBiaXVzT2JiNUZsRTRJZkRuZ3FlRDRINFlJemZ6ZktGMHdGOTJpeXdERDdFRTllMkNvZVFQMnVGS2NhS2Zr0gGcAUFVX3lxTE5tWWZMdnltQm5mVmFtQVlkb09XY3B5aGwybnM1NG03VFVWenRKMi1XbjYxa1I4dzRkbU12dDZxeVJ6NklFanI4bDMyUlBtNDdlT2s2a2dNWUxMMm91cEtxbUZYYXUzSE9ROFlYRFJPSEQzZXBHdldsLXpDWUZCRkNEazJuVkRRNldKcDRSdDZ3OWVkLVJjdzlMVDVpTw?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "ef8bcb154a68f37ac3b3",
+      "title": "Trabzonspor, Jablonec'i mağlup etti",
+      "url": "https://www.trthaber.com/haber/gundem/trabzonspor-jabloneci-maglup-etti-966152.html",
+      "published": "2026-12-10T22:48:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Trabzonspor, UEFA Konferans Ligi'nin beşinci haftasında Çekya'nın Jablonec takımını 20 yenerek ilk 8 yolunda büyük avantaj elde etti.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/trabzonspor-jabloneci-maglup-etti-966152.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "15048bc40ca3b9959b73",
+      "title": "Karamahmutoğlu fon dolandırıcılığını Zafer Partisi'nin öncelikli gündem maddesi saydı",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3JFcy1OU0lFaWo1cVpCb0x4ZDVCcldLMVM1WS0tN1o0SEtJM0g4aG1kUUJrYkc1bXJkY2RsN0RDVDZfVEJTSjBNZnlYWEFtNUEwbmZPWEdHMktfVjQzNnNraGhoRW9SU1FNQ2F6Wk01dzljeThVaVZKUW94MzFCX1k3TDNvUV9ER0RYN0pXdEcxWENncG9RSHhMNnLSAZwBQVVfeXFMUHdyRXMtTlNJRWlqNXFaQm9MeGQ1QnJXSzFTNVktLTdaNEhLSTNIOGhtZFFCa2JHNW1yZGNkbDdEQ1Q2X1RCU0owTWZ5WFhBbTVBMG5mT1hHRzJLX1Y0MzZza2hoaEVvUlNRTUNhelpNNXc5Y3k4VWlWSlFveDMxQl9ZN0wzb1FfREdEWDdKV3RHMVhDZ3BvUUh4TDZy?oc=5",
+      "published": "2026-12-10T22:45:32+03:00",
+      "source": "Haberler",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Haberler",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd3JFcy1OU0lFaWo1cVpCb0x4ZDVCcldLMVM1WS0tN1o0SEtJM0g4aG1kUUJrYkc1bXJkY2RsN0RDVDZfVEJTSjBNZnlYWEFtNUEwbmZPWEdHMktfVjQzNnNraGhoRW9SU1FNQ2F6Wk01dzljeThVaVZKUW94MzFCX1k3TDNvUV9ER0RYN0pXdEcxWENncG9RSHhMNnLSAZwBQVVfeXFMUHdyRXMtTlNJRWlqNXFaQm9MeGQ1QnJXSzFTNVktLTdaNEhLSTNIOGhtZFFCa2JHNW1yZGNkbDdEQ1Q2X1RCU0owTWZ5WFhBbTVBMG5mT1hHRzJLX1Y0MzZza2hoaEVvUlNRTUNhelpNNXc5Y3k4VWlWSlFveDMxQl9ZN0wzb1FfREdEWDdKV3RHMVhDZ3BvUUh4TDZy?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "c76d38cc8a15d21dc994",
+      "title": "Kırmızı bültenle aranan suç örgütü üyesi Türkiye'ye iade ediliyor",
+      "url": "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-iade-ediliyor-966151.html",
+      "published": "2026-12-10T22:42:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İçişleri Bakanlığı, kırmızı bültenle aranan organize suç örgütü üyesi Özdemir Davran'ın Sırbistan'da yakalanarak Türkiye'ye iade edilmek üzere tutuklandığını açıkladı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/kirmizi-bultenle-aranan-suc-orgutu-uyesi-turkiyeye-iade-ediliyor-966151.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "2bb0f5adb2a8c7ca9358",
+      "title": "Şimşek: Yeni bir şok olmazsa 2027 enflasyon hedefi yakalanabilir",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZzI0ME1aVnMxUm9qOEJKVF9TN21YU2ZyLUFMbzduNnEzT24wS2E0YmFXUzBtU2hDNWRoXy1zdDd5TFpSYzJfWlQ4Rzd0R1lsWUtZODlBTzN2a0NmRFBJTVlTVC10Mm5XTDlybVFabm0tRUVYaF9GS2tyVlBXbjhXaUQtRzU2T1dORWlNWFFkU0pCcnd5VC1NWXlmY0NfOWFmOVFhNE1xOVRFeTlW?oc=5",
+      "published": "2026-12-10T22:39:25+03:00",
+      "source": "dikGAZETE.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "dikGAZETE.com",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZzI0ME1aVnMxUm9qOEJKVF9TN21YU2ZyLUFMbzduNnEzT24wS2E0YmFXUzBtU2hDNWRoXy1zdDd5TFpSYzJfWlQ4Rzd0R1lsWUtZODlBTzN2a0NmRFBJTVlTVC10Mm5XTDlybVFabm0tRUVYaF9GS2tyVlBXbjhXaUQtRzU2T1dORWlNWFFkU0pCcnd5VC1NWXlmY0NfOWFmOVFhNE1xOVRFeTlW?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "ea496a682264fb929703",
+      "title": "Bakan Kacır: TÜRKSAT 7A uydumuzun çalışmalarına başladık",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-kacir-turksat-7a-uydumuzun-calismalarina-basladik-966150.html",
+      "published": "2026-12-10T22:31:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Sanayi ve Teknoloji Bakanı Mehmet Fatih Kacır, \"Yüksek hızlı veri iletim kapasitesi ve ek görev yükleriyle afet iletişimi, kamu hizmetleri ve güvenli haberleşme ihtiyaçlarımıza cevap verecek TÜRKSAT 7A uydumuzun çalışmalarına başladık.\" dedi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-kacir-turksat-7a-uydumuzun-calismalarina-basladik-966150.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "af64f1c1a6b5ce1eb128",
+      "title": "ABD Siber Komutanlığının iki ağının siber saldırıya uğradığı öne sürüldü",
+      "url": "https://www.trthaber.com/haber/dunya/abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-suruldu-966149.html",
+      "published": "2026-12-10T22:18:00+03:00",
+      "source": "TRT Haber",
+      "summary": "ABD Siber Komutanlığının kurum içi faaliyetlerde kullanılan iki ağının siber saldırıya uğradığı iddia edildi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/abd-siber-komutanliginin-iki-aginin-siber-saldiriya-ugradigi-one-suruldu-966149.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "960191e30925a5b43509",
+      "title": "BM: Batı Şeria'daki zeytin hasadında İsraillilerin saldırıları son 20 yılın en yüksek seviyesinde",
+      "url": "https://www.trthaber.com/haber/dunya/bm-bati-seriadaki-zeytin-hasadinda-israillilerin-saldirilari-son-20-yilin-en-yuksek-seviyesinde-966148.html",
+      "published": "2026-12-10T22:05:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Birleşmiş Milletler BM, işgal altındaki Batı Şeria genelinde eylülden bu yana zeytin hasadıyla bağlantılı İsraillilerin Filistinlilerin topraklarını gasbetmeye yönelik 469 saldırısının belgelendiğini belirterek bu rakamın, son 20 yılda kaydedilen en yüksek sayı olduğunu bildirdi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/bm-bati-seriadaki-zeytin-hasadinda-israillilerin-saldirilari-son-20-yilin-en-yuksek-seviyesinde-966148.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "c9d85fc687dc54e58399",
+      "title": "\"Bütçe disiplininden taviz vermeyeceğiz\"",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wZW9CbUdTeFVMenpCVlFJaVM1VVN0bWppSmxPTlNCNV9MVWxjOV9XWXAxOW9LOEJidDNhUlBPUU9qMGFzNzhtSjZNZTVOYXFsQnFMZzR1SktycVd0SFBmM2RIc3Z1dHVKWkdOOEIxcEtFMWpUYktlNQ?oc=5",
+      "published": "2026-12-10T22:02:00+03:00",
+      "source": "Borsa Gundem",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Borsa Gundem",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wZW9CbUdTeFVMenpCVlFJaVM1VVN0bWppSmxPTlNCNV9MVWxjOV9XWXAxOW9LOEJidDNhUlBPUU9qMGFzNzhtSjZNZTVOYXFsQnFMZzR1SktycVd0SFBmM2RIc3Z1dHVKWkdOOEIxcEtFMWpUYktlNQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "96ac0bfe581895530ba3",
+      "title": "Şimşek'ten 2027 hedefleri: reel sektöre destek, enflasyon %21",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzY5VG9MUWRuMy1TUnJmWU5GblF2c1pOZlN3MUgtX3hRQlpIazhWc2dnQ1AtMEhKQXRiaUMtdWptbVRDWEkySWRUOTRPOEhwSXZmSVhoNFlsT0xzX1lfN1lJRXV3ajZLWTllOE1BWFRrYjBzRTJLUkh0Mk5ybTlFZVVuMHk2ckdldi1FTUw2azJkbXZSWkc0UzFuVV80TzhB?oc=5",
+      "published": "2026-12-10T21:50:00+03:00",
+      "source": "Haberhergün",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Haberhergün",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSzY5VG9MUWRuMy1TUnJmWU5GblF2c1pOZlN3MUgtX3hRQlpIazhWc2dnQ1AtMEhKQXRiaUMtdWptbVRDWEkySWRUOTRPOEhwSXZmSVhoNFlsT0xzX1lfN1lJRXV3ajZLWTllOE1BWFRrYjBzRTJLUkh0Mk5ybTlFZVVuMHk2ckdldi1FTUw2azJkbXZSWkc0UzFuVV80TzhB?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "0119db2e0b95ab316469",
+      "title": "Bakan Güler, Suriyeli mevkidaşı ile görüştü",
+      "url": "https://www.trthaber.com/haber/gundem/bakan-guler-suriyeli-mevkidasi-ile-gorustu-966147.html",
+      "published": "2026-12-10T21:45:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Milli Savunma Bakanı Yaşar Güler, Suriye Savunma Bakanı Tümgeneral Murhaf Ebu Kasra ile telefon görüşmesi gerçekleştirdi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/bakan-guler-suriyeli-mevkidasi-ile-gorustu-966147.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "93edbf3d8c206351d715",
+      "title": "Bakan Uraloğlu: Ulaşım ağlarıyla bütünleşen yeni bir Türkiye inşa ediyoruz",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFNXWjZoTXNnYVZqOGhhNVNtRXI2SVFmVjUybXFsaUpzNnNDejExVUhULWhmMmZYSmh4OUFiN2FfbFh5cXdub3J2NTdhdDVEbHlBb3BRZFBqT2g2MVl0ZERRX05BWTZBS29nX3lDa2JpVUtHTDdqQnkxd3ByaFpfNTd5OEEzV2FKNWh6c3FzT0NyY0R5cDNyM0xOZHdINzZy?oc=5",
+      "published": "2026-12-10T21:36:04+03:00",
+      "source": "DHA | Demirören Haber Ajansı",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "DHA | Demirören Haber Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOdFNXWjZoTXNnYVZqOGhhNVNtRXI2SVFmVjUybXFsaUpzNnNDejExVUhULWhmMmZYSmh4OUFiN2FfbFh5cXdub3J2NTdhdDVEbHlBb3BRZFBqT2g2MVl0ZERRX05BWTZBS29nX3lDa2JpVUtHTDdqQnkxd3ByaFpfNTd5OEEzV2FKNWh6c3FzT0NyY0R5cDNyM0xOZHdINzZy?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "5443339e29ce794dd454",
+      "title": "Güne ilk bakış: Piyasaların odağında TCMB faiz kararı ve ABD enflasyonu var",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMmhyZ0J1a0lhR1ppU1pEV2daSndmTFQwT3dJelA2clkxdzNzQWJXTGVTXzMyM2xDZ2VEeldfVGcxVHpmUVd2Wnp6R0tvUThsRUItUXJjMzU2ZXRUV2hkZVgycE0xTUR5VVNOX3NGTXBUY1dOTVVNNzFGS2FqMXBGU21EOUtZV1BldFZfeGUwem5Fa3NkY0FUUjNJNFhPNjFwRjZYUEZDWmg?oc=5",
+      "published": "2026-12-10T21:32:51+03:00",
+      "source": "EKOTÜRK",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOMmhyZ0J1a0lhR1ppU1pEV2daSndmTFQwT3dJelA2clkxdzNzQWJXTGVTXzMyM2xDZ2VEeldfVGcxVHpmUVd2Wnp6R0tvUThsRUItUXJjMzU2ZXRUV2hkZVgycE0xTUR5VVNOX3NGTXBUY1dOTVVNNzFGS2FqMXBGU21EOUtZV1BldFZfeGUwem5Fa3NkY0FUUjNJNFhPNjFwRjZYUEZDWmg?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "6a02a07da8448d724444",
+      "title": "Bakan Şimşek: 2027'de çok daha güçlü şekilde reel sektörü önceliklendireceğiz",
+      "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-cok-daha-guclu-sekilde-reel-sektoru-onceliklendirecegiz-966146.html",
+      "published": "2026-12-10T21:27:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Hazine ve Maliye Bakanı Mehmet Şimşek, reel sektörün sıkıntılarının farkında olduklarını belirterek, \"Bu sıkıntıları hafifletmek için, özellikle finansmana erişimi artırmak için vergi politikalarıyla elimizden geleni yaptık ama 2027'de çok daha güçlü bir şekilde reel sektörü önceliklendireceğiz, reel sektöre destek vereceğiz.\" dedi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/bakan-simsek-2027de-cok-daha-guclu-sekilde-reel-sektoru-onceliklendirecegiz-966146.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "44f24703721b2b27f60c",
+      "title": "Ümit Özdağ: Asgari ücret 52 bin TL olmalı",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBYkZDWVRYM3l3anFCM3Vpc0t6Y2p1Wml3WkFxYlB4bzdWTDd2elBYNnBfczlzS0M2cmI0a1Z0cnNWR0tYZGRKMGFjMzNmc3YzekF4Sm12WWJyMWllNFE2WVk1SThoZm8wVC13Uk9GUHA5bXZlU0xtZ3lqb1VMbXc?oc=5",
+      "published": "2026-12-10T21:07:42+03:00",
+      "source": "Kapsam Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye",
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Kapsam Haber",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBYkZDWVRYM3l3anFCM3Vpc0t6Y2p1Wml3WkFxYlB4bzdWTDd2elBYNnBfczlzS0M2cmI0a1Z0cnNWR0tYZGRKMGFjMzNmc3YzekF4Sm12WWJyMWllNFE2WVk1SThoZm8wVC13Uk9GUHA5bXZlU0xtZ3lqb1VMbXc?oc=5"
+        },
+        {
+          "name": "Başkent Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sOXBBdFJEa2s2SXlZQW5NVXdIeGZ3RGt0VTZhUU9vdzNhVk44QVR2LWRVMC1LM1lKemtlX1ViaGFVUGlNTmNSR3JTNy04T29KOFJFOTZpTkFZUk1PUUc2Y2RvZEhYU0ZjLWdYSkdCclBrQ0k5NHR2dGNtR0ZfQQ?oc=5"
+        },
+        {
+          "name": "N Haber İzmir",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTG82N3FYVW9oTjgtZlp1SXNaQkpYSlZucW8wYzdWNEV3UnFNTnQ3TTF5NHJ0OVlwQjl2WjFOWkVKamxyTk8zb0l5eEdvOWVLWTRyamk4aFNSamFMZjlyMTRfSkR0VXJRQXRseHY4RENkOWtMMzJWeTdYVVJ3UW44TFFMXzc?oc=5"
+        },
+        {
+          "name": "Yeni İzmir Haber",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOSXlYbl81b2VuMVhpUHFwZE1aUE9YZ0RHTnRNcWNEdkEwV19kN0RCUnNfSHhmczZTVEVXTlVLTXFzQllTMUY1LWRvYmtkUy02VHFlSE9vLUxuOERBSTBHUlRiTXpMSGNNSUZFbnhONmptNENxb3U0d1pCVG9wRGp3a3FR?oc=5"
+        },
+        {
+          "name": "Gerçek Taraf",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVVJRVzB4NDRvcXJNVjRMdnN5N19kZzViVGN4a1BVc1hmMXc2UmVzTUpOWGdHQlhScks0alVtQnFTOTBVQmljeU5JWWhSamY5ZlNKM0JXc0t2c2MzRk80VEJnSVB0R05oa0kzcTEwNC1hb3c3RTZQVXlKSWhHbHpEZ3AzSzQzZTg?oc=5"
+        },
+        {
+          "name": "Haberiniz",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZC1WUzZJRXBrcU5jcHhYZmh2alZINm5UT1JlM2VhUk1DVWdScEhwRjFjQnNQZnpMR1FzLXNnbkE5bXlfcWY4QjZYRElXQTF4MjZZcVJpeEhhTjJXWWFoSmk3Y2ZZS18zNUhpU0dBZlRRVlRaTDJxRUR6MWczbDBqYQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "63fc17bdb042f008e86b",
+      "title": "Cumhurbaşkanı Erdoğan'dan Bekir Bozdağ'ın ailesine taziye ziyareti",
+      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bekir-bozdagin-ailesine-taziye-ziyareti-966145.html",
+      "published": "2026-12-10T21:06:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, eski Adalet Bakanı ve AK Parti Şanlıurfa Milletvekili Bekir Bozdağ'ın ailesine taziye ziyaretinde bulundu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-bekir-bozdagin-ailesine-taziye-ziyareti-966145.html"
+        },
+        {
+          "name": "https://www.ensondakika.com.tr/",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcDcycVFKNGp2Y0RhUXNlV1NjTENKc3gtZzFPSmcyVU5QbERJazFxdXZoeThPS2V6cENkWXRWeVA0ZHhRR2RhT0lfMHVjZWZOTDdVdkRUaFhSNUVQUDNSTmlVR1lMZTFyUGREc0JhdFFEdWlFX21MUWk0RDRBZUpVaWRod1JuSGFacy1uQThhdnhWY3lOZ0VsaGZ0ZGlobEROM1l4YXNyVUVkMmpPT1lxem90V0Fxdk0?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "05315578b1781f283b8a",
+      "title": "Trump, Erdoğan’la pazartesi günü Miami’de görüşeceğini açıkladı",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdW1IdEhQZVJiS1FYaUppUUlpQkJXNVFEbWNIZlBOX05ydmJwc1V3TmUxTFRqNWVVZVFnMDRKeHhVc2sweWxVa19sTGpVLVhGU2FzSkVLN3ctcUxPak9aWWxaOXBpdGU0d1draWFfeExEcDNxY2lmQkVhVTJUSHdXVDZ0RjZWY2VONDNBNTlB?oc=5",
+      "published": "2026-12-10T20:55:46+03:00",
+      "source": "Bugün Kıbrıs",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Bugün Kıbrıs",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdW1IdEhQZVJiS1FYaUppUUlpQkJXNVFEbWNIZlBOX05ydmJwc1V3TmUxTFRqNWVVZVFnMDRKeHhVc2sweWxVa19sTGpVLVhGU2FzSkVLN3ctcUxPak9aWWxaOXBpdGU0d1draWFfeExEcDNxY2lmQkVhVTJUSHdXVDZ0RjZWY2VONDNBNTlB?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b025a1a69da47ae3c469",
+      "title": "Görevine iade edilen Mardin Belediye Başkanı Ahmet Türk, Bahçeli'ye teşekkür etti",
+      "url": "https://www.bbc.com/turkce/articles/cjy5xvw41344o?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T20:54:26+03:00",
+      "source": "BBC Türkçe",
+      "summary": "İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ve Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu.",
+      "summaryLimited": true,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/7531/live/fb3efa30-f4c1-11f1-8195-9b194497d3ab.jpg",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cjy5xvw41344o?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "9276d958b1d7cf763ca3",
+      "title": "Şimşek 2027 ekonomi hedeflerini açıkladı: Enflasyon yüzde 21 olacak",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGRIZkdYa28wTHJoRVY0VW9pRWY4QjJmLXdKalRHWlJkdGJpOXlrZ2lUOGJ3Q3VtdnVaQ2JpSmV1SUlHU2laQXU4ZTc4czcxLU1xclM3TWZxMkU4bG83cFFZZVNBOHNNX09HZkZVR2ZGYllPQV81b0ctdFNlc2diUkp2U2xZSDhudVB0OHgwLUFmdGt1c29tZWUxRjE5QQ?oc=5",
+      "published": "2026-12-10T20:44:00+03:00",
+      "source": "Nirvana Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Nirvana Haber",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdGRIZkdYa28wTHJoRVY0VW9pRWY4QjJmLXdKalRHWlJkdGJpOXlrZ2lUOGJ3Q3VtdnVaQ2JpSmV1SUlHU2laQXU4ZTc4czcxLU1xclM3TWZxMkU4bG83cFFZZVNBOHNNX09HZkZVR2ZGYllPQV81b0ctdFNlc2diUkp2U2xZSDhudVB0OHgwLUFmdGt1c29tZWUxRjE5QQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "03ce91c4816b78d31efb",
+      "title": "Özdağ: Türk seyircisine misafir muamelesi yapılması gerektiği hatırlatılmalı",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHhLUlBRYzZNZ3R6b0NzNzBrOWZiZHlsNV9maDdYd1dXUVpLRWd0elJETVRoRklMUEZESnItZXg3MGtpTWNNVzZjdzNqTHg2ZFVlSzdVSDMweHIybDRZMHV1cVZtQi1DWUMyb0ROc3R1a0pqRTN5c1otT3RCajQ2ZmhZMUJwaThEYml5cjVjZlh4dk05VXVURFI1SDZ0N3drZU1fTkZPYm9TWUR3ZVBVSlQ5VDk?oc=5",
+      "published": "2026-12-10T20:35:03+03:00",
+      "source": "Afyon Star Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Afyon Star Haber",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOHhLUlBRYzZNZ3R6b0NzNzBrOWZiZHlsNV9maDdYd1dXUVpLRWd0elJETVRoRklMUEZESnItZXg3MGtpTWNNVzZjdzNqTHg2ZFVlSzdVSDMweHIybDRZMHV1cVZtQi1DWUMyb0ROc3R1a0pqRTN5c1otT3RCajQ2ZmhZMUJwaThEYml5cjVjZlh4dk05VXVURFI1SDZ0N3drZU1fTkZPYm9TWUR3ZVBVSlQ5VDk?oc=5"
+        },
+        {
+          "name": "hibya.com",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYnhPNXVvbkVvVFZPR3lvQUJwVWNjVmJzem9SYkFHM3FpeWdTSzZpcVFLOXI0T1lvMmt5YWR4RjNtR2RqVXhSMUlHMXJWdjNPY0l4Q1Y0d2lscjZLZVZ2RWtNMi10Y1lpazV3WDZzbnYzVl8yRVRxclRncXRvS0JROTgxWmpmb2RvcEdjQWNmY1YxdlN2dDNsXzlTUldHLTdPZWJF?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "7cd17579ddf966d42a72",
+      "title": "Yeni nesil araç muayene dönemi Ağustos 2027'de başlıyor",
+      "url": "https://www.trthaber.com/haber/ekonomi/yeni-nesil-arac-muayene-donemi-agustos-2027de-basliyor-966144.html",
+      "published": "2026-12-10T20:31:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Ulaştırma ve Altyapı Bakanı Abdulkadir Uraloğlu, yeni nesil araç muayene istasyonlarına ilişkin, \"Ağustos 2027'de devreye alıyoruz ve vatandaşın kredi kartı komisyonunu bu vesileyle kaldırmış olacağız. Hayırlı, uğurlu olsun.\" dedi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/yeni-nesil-arac-muayene-donemi-agustos-2027de-basliyor-966144.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "daee1bce4d079e70b23d",
+      "title": "İran Devrim Muhafızları: ABD'ye ait üçüncü insansız denizaltı ele geçirildi",
+      "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi-966143.html",
+      "published": "2026-12-10T20:26:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İran Devrim Muhafızları Ordusu, ABD ordusuna ait üçüncü insansız denizaltının sağlam şekilde ele geçirildiğini bildirdi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/iran-devrim-muhafizlari-abdye-ait-ucuncu-insansiz-denizalti-ele-gecirildi-966143.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "182efecb0f68a02561d8",
+      "title": "2026 Nobel Ödülleri sahiplerine verildi",
+      "url": "https://www.trthaber.com/haber/dunya/2026-nobel-odulleri-sahiplerine-verildi-966142.html",
+      "published": "2026-12-10T20:25:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İsveç'in başkenti Stockholm'de, 2026 fizik, tıp, kimya, ekonomi ve edebiyat dallarındaki Nobel Ödülleri törenle sahiplerine takdim edildi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/2026-nobel-odulleri-sahiplerine-verildi-966142.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "f955d02a8e9df0fa7ca9",
+      "title": "Özdağ’dan yılın ilk yarısı için 52 bin lira asgari ücret önerisi",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0loSUJYVTVkXzhBR1U3bnh2QVhaZXZ2NS1VdVcxUk56dmdXRElha1NyYnNlQV9GTmNjNC00UVc5SHEwOFVWVi1xeTU5UmNpMHBEaFMxYWR2dzBwOHRET0tvSHBMVTlzNFFSak9uNGo5RUNUUDRiNFRGSUVxVEpFUXhTd0NfUTJlZEJOdGNXQ0JiTVRaT1lDUE1yaldYRjdhWFNCUk5EdTJkS3Bq?oc=5",
+      "published": "2026-12-10T20:19:57+03:00",
+      "source": "Ankara Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye",
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Ankara Haber",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0loSUJYVTVkXzhBR1U3bnh2QVhaZXZ2NS1VdVcxUk56dmdXRElha1NyYnNlQV9GTmNjNC00UVc5SHEwOFVWVi1xeTU5UmNpMHBEaFMxYWR2dzBwOHRET0tvSHBMVTlzNFFSak9uNGo5RUNUUDRiNFRGSUVxVEpFUXhTd0NfUTJlZEJOdGNXQ0JiTVRaT1lDUE1yaldYRjdhWFNCUk5EdTJkS3Bq?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "f653b0d26571289feffa",
+      "title": "İletişim Başkanlığının \"Ayın Tarihi\" dergisinin kasım sayısı yayımlandı",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTdhTHh4bDk5akh0VXhXTVBabk00eFBEcFlQX19MOG5HUURRMDNQSzljSUVrYnltLW5URWVvdVFyRkU1SjNpYTJmR2ZJSkFjZ1dFUllvY2UwcHdxWkVKUXVCckJzX05FcHcxYXBhaHF6bERWMldNYm9kakk1ZzVkVEd4clBUQXlCN2ZYNFhOMnFtamZGdG9WNHFDMy1IdHgxTDVUTWRLdUE?oc=5",
+      "published": "2026-12-10T20:09:10+03:00",
+      "source": "Anadolu Ajansı",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObTdhTHh4bDk5akh0VXhXTVBabk00eFBEcFlQX19MOG5HUURRMDNQSzljSUVrYnltLW5URWVvdVFyRkU1SjNpYTJmR2ZJSkFjZ1dFUllvY2UwcHdxWkVKUXVCckJzX05FcHcxYXBhaHF6bERWMldNYm9kakk1ZzVkVEd4clBUQXlCN2ZYNFhOMnFtamZGdG9WNHFDMy1IdHgxTDVUTWRLdUE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "1c5301cadc1b57b66c63",
+      "title": "İsrail Meclisi'nde Eisenkot hükümeti için yapılan güvenoyu oturumu gergin başladı",
+      "url": "https://www.trthaber.com/haber/dunya/israil-meclisinde-eisenkot-hukumeti-icin-yapilan-guvenoyu-oturumu-gergin-basladi-966141.html",
+      "published": "2026-12-10T20:06:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İsrail Meclisi'nde Yashar Partisi Başkanı Gadi Eisenkot liderliğindeki koalisyon hükümeti için yapılan güven oylaması oturumu gergin başladı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/israil-meclisinde-eisenkot-hukumeti-icin-yapilan-guvenoyu-oturumu-gergin-basladi-966141.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "ff9a706ec4d1d63fb7b8",
+      "title": "Cumhurbaşkanı Erdoğan'dan Regaip Kandili mesajı",
+      "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-regaip-kandili-mesaji-966140.html",
+      "published": "2026-12-10T19:31:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan, Regaip Kandili'ni ve mübarek üç ayları kutladı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/cumhurbaskani-erdogandan-regaip-kandili-mesaji-966140.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "4690768559e8326b2e07",
+      "title": "Ümit Özdağ: Asgari ücret ilk yarıya 52 bin TL önerisi",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUG5WRnVDckJFOXVBa0FJT0dFb1NzNHRzLVhrN0Q5cHlNOWhwN0QtekRLRFY2SXhXTnlGTU1ScjNVM2h6bVBRR1FIOEVTR0I1ajJVVVFnVzlBa2M1NUhNUmtVOUFFZl9iSFJfbmhpYk02T1ZaUzZvZkgzUVRHVVlSTWdsUkNGSmQ3cm5lcll5N2ZIZw?oc=5",
+      "published": "2026-12-10T19:13:07+03:00",
+      "source": "Haber Ege",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Haber Ege",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUG5WRnVDckJFOXVBa0FJT0dFb1NzNHRzLVhrN0Q5cHlNOWhwN0QtekRLRFY2SXhXTnlGTU1ScjNVM2h6bVBRR1FIOEVTR0I1ajJVVVFnVzlBa2M1NUhNUmtVOUFFZl9iSFJfbmhpYk02T1ZaUzZvZkgzUVRHVVlSTWdsUkNGSmQ3cm5lcll5N2ZIZw?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "4bdcba4db912cdc71231",
+      "title": "Meclis kulisinde fenalaşan CHP'li Hüseyin Yıldız hastaneye kaldırıldı",
+      "url": "https://www.trthaber.com/haber/gundem/meclis-kulisinde-fenalasan-chpli-huseyin-yildiz-hastaneye-kaldirildi-966139.html",
+      "published": "2026-12-10T19:08:00+03:00",
+      "source": "TRT Haber",
+      "summary": "CHP Aydın Milletvekili Hüseyin Yıldız, kalp krizi şüphesiyle hastaneye kaldırıldı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/meclis-kulisinde-fenalasan-chpli-huseyin-yildiz-hastaneye-kaldirildi-966139.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "a59d9fd9961219672dd6",
+      "title": "KTÖS’ten vatandaşlık dolandırıcılığı için iki toplumlu soruşturma çağrısı",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQWpaTFRNY005V0JPVDJwMXJaajJEZWJCMklzYm1pajRYVDczS1A2RTdIUk0yZjZDMFRaaXVLSmw4WDJPNTZmUUh6cFcwNmlqbFphc3lsZEp6SU0ybkxXRm5qN3M4bXVPRFFqNlhoTjlMMjFQbHcxeHZkMk1mb3RzdEJjRDc3R0Z3QnFOdkVZWGoxcWZFX1lHcWtNNGNaQQ?oc=5",
+      "published": "2026-12-10T18:59:05+03:00",
+      "source": "Bugün Kıbrıs",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Bugün Kıbrıs",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQQWpaTFRNY005V0JPVDJwMXJaajJEZWJCMklzYm1pajRYVDczS1A2RTdIUk0yZjZDMFRaaXVLSmw4WDJPNTZmUUh6cFcwNmlqbFphc3lsZEp6SU0ybkxXRm5qN3M4bXVPRFFqNlhoTjlMMjFQbHcxeHZkMk1mb3RzdEJjRDc3R0Z3QnFOdkVZWGoxcWZFX1lHcWtNNGNaQQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "a5a68d3f65c9b079b12e",
+      "title": "Bakan Bolat: Türkiye’nin ticaretinde İslam ülkelerinin payını 2030’a kadar yüzde 30’a ulaştırmayı hedefliyoruz",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPajN6dUJhVTVSem02QUVBSGU0OWVGTHhUdjRYclRuWWo4OExxQWpyRFluUnZOeWxnTTFDZXZ5X1NUVzR1dUVJUnZic21KUXhwMlFkWmx4VUxDeUEzZmJDUUlXSTJLVmUyclFkdmVUMTB4ck9aaTR2cF91cDFMQkhfV2M5TjBwNnZwa2R6Vlo0ZVdidWEyUUw5akFDb0JqWUFFUTB4ektUQXZhRGJra2dnZnRPbVJ3QWJaWHFQd2lQQkRWOWFuQ1JEaWZpZXJHckFGQlhEYkJqWms4S3VWSzRFLUlXSDNlVktyZHc?oc=5",
+      "published": "2026-12-10T18:57:00+03:00",
+      "source": "dikGAZETE.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "dikGAZETE.com",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPajN6dUJhVTVSem02QUVBSGU0OWVGTHhUdjRYclRuWWo4OExxQWpyRFluUnZOeWxnTTFDZXZ5X1NUVzR1dUVJUnZic21KUXhwMlFkWmx4VUxDeUEzZmJDUUlXSTJLVmUyclFkdmVUMTB4ck9aaTR2cF91cDFMQkhfV2M5TjBwNnZwa2R6Vlo0ZVdidWEyUUw5akFDb0JqWUFFUTB4ektUQXZhRGJra2dnZnRPbVJ3QWJaWHFQd2lQQkRWOWFuQ1JEaWZpZXJHckFGQlhEYkJqWms4S3VWSzRFLUlXSDNlVktyZHc?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "a15f501e21066ce9c737",
+      "title": "Gazze'de soğuk hava nedeniyle 11 günlük bebek hayatını kaybetti",
+      "url": "https://www.trthaber.com/haber/dunya/gazzede-soguk-hava-nedeniyle-11-gunluk-bebek-hayatini-kaybetti-966138.html",
+      "published": "2026-12-10T18:41:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İsrail'in soykırım saldırılarıyla yıkıma uğratarak yakıt ve insani yardım girişini engellediği Gazze Şeridi'nde 11 günlük bir bebeğin soğuktan yaşamını yitirdiği bildirildi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/gazzede-soguk-hava-nedeniyle-11-gunluk-bebek-hayatini-kaybetti-966138.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b7256ce0c081077ef681",
+      "title": "Putin: Doğu Ukrayna'nın fethi 'kaçınılmaz'",
+      "url": "https://www.bbc.com/turkce/articles/cklyw8nqp03qo?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T18:36:08+03:00",
+      "source": "BBC Türkçe",
+      "summary": "Rusya Devlet Başkanı Vladimir Putin, her yıl düzenlenen ve halkın sorularını yanıtladığı uzun soluklu programda, zafere ulaşana kadar Ukrayna'da savaşa devam edeceğini söyledi.",
+      "summaryLimited": true,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/9ec0/live/53158750-f4af-11f1-adce-d13ac0b54061.jpg",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cklyw8nqp03qo?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "85a88331aff412a17f18",
+      "title": "Meteoroloji'den 22 il için sarı kodlu uyarı",
+      "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-22-il-icin-sari-kodlu-uyari-966137.html",
+      "published": "2026-12-10T18:35:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Meteoroloji Genel Müdürlüğü MGM, Ankara'nın da aralarında bulunduğu 22 il için sarı kodlu meteorolojik uyarıda bulundu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-22-il-icin-sari-kodlu-uyari-966137.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "d11cb00cd1898ff5bd41",
+      "title": "Altın günü nasıl kapattı? İşte fiyatlar...",
+      "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-966136.html",
+      "published": "2026-12-10T18:31:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Borsa İstanbul Kıymetli Madenler ve Kıymetli Taşlar Piyasası'nda KMKTP standart altının kilogram fiyatı, günün sonunda 6 milyon 230 bin liraya geriledi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/altin-gunu-nasil-kapatti-iste-fiyatlar-966136.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "20aa7167055023a9e1d8",
+      "title": "Finansın kalbi Turkuvaz Medya'da atıyor! Bakan Şimşek'ten açıklamalar",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObnFjYU9WY19jcUxFR1hIM0k5YXJKbjg5WkR0NS1CSnhyTWtWWDd4R0EtV2J0YS1XR0ttTk1YM0FEZ2tGQjllT0tDOFJMemlwVjU0NWhJTzFlX08zRzFzSU9WT0tWbk9FQjc3Q25kZ1dBeUVYcUJxeVEta3A0dkVsUUxJUmtkem1aNzlJdE5OUEdGeU1UbFNjUVlYYXowU0hEMWhZd1cxQm5UVjht?oc=5",
+      "published": "2026-12-10T18:28:36+03:00",
+      "source": "A Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "A Haber",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObnFjYU9WY19jcUxFR1hIM0k5YXJKbjg5WkR0NS1CSnhyTWtWWDd4R0EtV2J0YS1XR0ttTk1YM0FEZ2tGQjllT0tDOFJMemlwVjU0NWhJTzFlX08zRzFzSU9WT0tWbk9FQjc3Q25kZ1dBeUVYcUJxeVEta3A0dkVsUUxJUmtkem1aNzlJdE5OUEdGeU1UbFNjUVlYYXowU0hEMWhZd1cxQm5UVjht?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "d08b4ba12c000c17f3aa",
+      "title": "Ümit Özdağ'dan Asgari Ücret ve Terörle Mücadeleye İlişkin Kritik Açıklamalar",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTk2Zk9ZMkZTZkJ1MzhLX3R2dnhNZExzUnRDdHNuSDlYVGgyZ0phQTI0eDZDZnhuakpka3o3empYeUotTWlkb1Y5RHJfR0owRWFIU2RDQzFzU0ZKX2FjUUhNMzJXdmxsUmV0eEpsX3BRUDU1YWt0NkhGSmZmSTNpSjBrcEVDdGhadzhXZDdhN3VveXhpMnBQVVp2el9IQWpGNlhwS1ZmRmFEdTZkazVuTTZNcVhTbWcwaUZN?oc=5",
+      "published": "2026-12-10T18:24:54+03:00",
+      "source": "ajansturkhaber.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "ajansturkhaber.com",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTk2Zk9ZMkZTZkJ1MzhLX3R2dnhNZExzUnRDdHNuSDlYVGgyZ0phQTI0eDZDZnhuakpka3o3empYeUotTWlkb1Y5RHJfR0owRWFIU2RDQzFzU0ZKX2FjUUhNMzJXdmxsUmV0eEpsX3BRUDU1YWt0NkhGSmZmSTNpSjBrcEVDdGhadzhXZDdhN3VveXhpMnBQVVp2el9IQWpGNlhwS1ZmRmFEdTZkazVuTTZNcVhTbWcwaUZN?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "1eb9cb49fedf010fbc25",
+      "title": "Özdağ'dan asgari ücret için 52 bin TL teklifi",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWFHYlAyLTZKNGtaRUcwUFJaUlh3WUh0VElkeDJGbHhSZHRZYlkxdnpORDZOUkF2cEVid0NzRHY1bGRQQy1lbzFRcWNmeWFjWi1IQy1iNFhFN0ZheUN2UFQ0cVA2cm03Y0NITW1oWk5tTkVHS1ZEVVBPcWE2QllyT0tPcjJuVUktZFY2M2Q1Q2hrNVZp?oc=5",
+      "published": "2026-12-10T18:24:00+03:00",
+      "source": "Alparslan Diyarı",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Alparslan Diyarı",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLWFHYlAyLTZKNGtaRUcwUFJaUlh3WUh0VElkeDJGbHhSZHRZYlkxdnpORDZOUkF2cEVid0NzRHY1bGRQQy1lbzFRcWNmeWFjWi1IQy1iNFhFN0ZheUN2UFQ0cVA2cm03Y0NITW1oWk5tTkVHS1ZEVVBPcWE2QllyT0tPcjJuVUktZFY2M2Q1Q2hrNVZp?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "5489288e7e750208bd71",
+      "title": "Trump'tan Türkiye ve Erdoğan açıklaması: Hayranım haberi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdENrVmpYY1hNTzBfQjZhajJvMjFUTHpiS0pEVGZjQ2JBY1l5WTlRMHlfbDZXaTNJbXM3ZFdoZDJfNWM5ajg2WjcyTTFSMmtNbXB3dG8tbC1tLTd2aTdZUXhKYVBVOVlYR255ZG5GRTNKQ1dlNHJJWjh1NGpqRUtTVmo0N3c5R3FFNExubnhodEtvNHlwWlZCVA?oc=5",
+      "published": "2026-12-10T18:17:38+03:00",
+      "source": "Finans Gündem",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Finans Gündem",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPdENrVmpYY1hNTzBfQjZhajJvMjFUTHpiS0pEVGZjQ2JBY1l5WTlRMHlfbDZXaTNJbXM3ZFdoZDJfNWM5ajg2WjcyTTFSMmtNbXB3dG8tbC1tLTd2aTdZUXhKYVBVOVlYR255ZG5GRTNKQ1dlNHJJWjh1NGpqRUtTVmo0N3c5R3FFNExubnhodEtvNHlwWlZCVA?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b30cc58652a4ad6b1fa4",
+      "title": "Bakan Kurum açıkladı! Kentsel dönüşümde yeni hedef: 1 milyon konut - Son Dakika Ekonomi Haberleri | Video",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaWtmWlJlM3ZLX3FHakZtX2p3UWhiYmthZHo4dTRzODZLZ0FDQ3dBOEpFdzZYRWxWcG5ZSDd4QS1YXzVlZjFhSTBvYVpFWHhwdFNrOXMtOEM5dVRSa2J2VU5salREM1lxRHRzNHFYSDExOWI5S1N6SUE1TTZMa1dCZF9wQkpoTElzUEhsOXZ6UkdNRzE2RmdMTkJSZi1UanAxM0otYzJORQ?oc=5",
+      "published": "2026-12-10T18:10:00+03:00",
+      "source": "CNN Türk",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "CNN Türk",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPaWtmWlJlM3ZLX3FHakZtX2p3UWhiYmthZHo4dTRzODZLZ0FDQ3dBOEpFdzZYRWxWcG5ZSDd4QS1YXzVlZjFhSTBvYVpFWHhwdFNrOXMtOEM5dVRSa2J2VU5salREM1lxRHRzNHFYSDExOWI5S1N6SUE1TTZMa1dCZF9wQkpoTElzUEhsOXZ6UkdNRzE2RmdMTkJSZi1UanAxM0otYzJORQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "6d894c69680c9711ee07",
+      "title": "Birçok ilde eğitime kar tatili",
+      "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-tatili-966135.html",
+      "published": "2026-12-10T18:08:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Birçok ilde devam eden kar yağışı ve buzlanma riski nedeniyle eğitim öğretime bir gün ara verildi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/turkiye/bircok-ilde-egitime-kar-tatili-966135.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "4bba5a5abd10cf3fea62",
+      "title": "Bakan Memişoğlu'ndan 'Geleceğin Hastanesi' Açıklaması: 11 Yeni Şehir Hastanesi Daha Planlanıyor",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbngzLTVXNUpXOGdRT2RrS1NWRE5sYUdxM2xhRU1zOFdQVFJNWlh6NG1pNXJScHo2QmdfODN3UXE2VG8wSlp0bGNUY1B1UmRfVXZiejFYSVlIS3ItVVIwaDFpbnhZeHByNjFsZnVjQnF0aUpFSFR6b0J4ZUFTUWlVWDRFbEpQU2N5RzdMalFIVkxCZ19pajZVU24yOWYxR3QxTjVwckxFNWNmWVpBQWppU0p3M3NFem1IVjFNY2VuaXZ2SXM?oc=5",
+      "published": "2026-12-10T18:06:23+03:00",
+      "source": "Sağlık Aktüel",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Sağlık Aktüel",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNbngzLTVXNUpXOGdRT2RrS1NWRE5sYUdxM2xhRU1zOFdQVFJNWlh6NG1pNXJScHo2QmdfODN3UXE2VG8wSlp0bGNUY1B1UmRfVXZiejFYSVlIS3ItVVIwaDFpbnhZeHByNjFsZnVjQnF0aUpFSFR6b0J4ZUFTUWlVWDRFbEpQU2N5RzdMalFIVkxCZ19pajZVU24yOWYxR3QxTjVwckxFNWNmWVpBQWppU0p3M3NFem1IVjFNY2VuaXZ2SXM?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "93d44a1bcb602ff8d703",
+      "title": "AK Parti Genel Sekreteri İnan, İzmir'deki iş dünyası temsilcileri ile görüştü",
+      "url": "https://www.trthaber.com/haber/guncel/ak-parti-genel-sekreteri-inan-izmirdeki-is-dunyasi-temsilcileri-ile-gorustu-966134.html",
+      "published": "2026-12-10T18:01:00+03:00",
+      "source": "TRT Haber",
+      "summary": "AK Parti Genel Sekreteri Eyyüp Kadir İnan, İzmir Ticaret Odası Yönetim Kurulu Başkanı Mahmut Özgener, Ege Bölgesi Sanayi Odası Yönetim Kurulu Başkanı Mustafa Karabağlı ve İzmir Ticaret Borsası Yönetim Kurulu Başkanı Ömer Gökhan Tuncer ile bir araya geldi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/guncel/ak-parti-genel-sekreteri-inan-izmirdeki-is-dunyasi-temsilcileri-ile-gorustu-966134.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "7343b89815dbfba4fac4",
+      "title": "Trump: Erdoğan'ın büyük hayranıyım, pazartesi burada olacak onunla görüşeceğim",
+      "url": "https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html",
+      "published": "2026-12-10T17:46:00+03:00",
+      "source": "TRT Haber",
+      "summary": "ABD Başkanı Donald Trump, Cumhurbaşkanı Recep Tayyip Erdoğan'ın pazartesi günü Miami'ye geleceğini ve kendisiyle görüşeceğini açıkladı. Trump, \"Türkiye'nin ve Cumhurbaşkanı Erdoğan'ın büyük hayranıyım\" ifadelerini kullandı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/trump-erdoganin-buyuk-hayraniyim-pazartesi-burada-olacak-onunla-gorusecegim-966133.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "cde94da862481cddeab3",
+      "title": "Trump'tan Türkiye açıklaması: 'Türkiye'nin hayranıyım, Erdoğan'ı çok severim'",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjhIVW1NVS12LUlzNEdBS3NaMFdER1VlQ0d5Q0YtM1F1ZDZkVUJ2NTRjekdjTERpVmQyQ1BFaURqYm1YM1BZRk04d21HUnFRQlRINk9la29qbVY3eVVLV3pETzZjVUFjS3dXb3R3b2lfWi02YXJieFIwcm9hTlJXTjZNQWo0NHEtVkwwX3pFd2dSMDFid05JbUJ5Y1FWUjJWWjNxcTQwMXdWX2RkQnRHZVc0YmRNSTVZ?oc=5",
+      "published": "2026-12-10T17:45:00+03:00",
+      "source": "Cumhuriyet",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Cumhuriyet",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQjhIVW1NVS12LUlzNEdBS3NaMFdER1VlQ0d5Q0YtM1F1ZDZkVUJ2NTRjekdjTERpVmQyQ1BFaURqYm1YM1BZRk04d21HUnFRQlRINk9la29qbVY3eVVLV3pETzZjVUFjS3dXb3R3b2lfWi02YXJieFIwcm9hTlJXTjZNQWo0NHEtVkwwX3pFd2dSMDFid05JbUJ5Y1FWUjJWWjNxcTQwMXdWX2RkQnRHZVc0YmRNSTVZ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "5f4cf8178a729ad15658",
+      "title": "IIF, Türkiye ekonomisine ilişkin büyüme tahminlerini açıkladı",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVER4amJMaUVob0NQUzB2TmJIajZmY1FYRXZUdlZuMzAyaTQ0amdMeWgzcDl6R1ZXWVdyVzMwZTlyTGFNX0Utd0NfMzRNSWJjaUt0TjBNamdkaC1WN1ZMVUNFWDYwWnV4VnpZaXptc19pNHlyRWUwWmtWUVJjSkwxd2lQSGd2ZmphQnZteEFvNHJTOHF1bmZYOUU4MFNCOC13TUNv?oc=5",
+      "published": "2026-12-10T17:21:15+03:00",
+      "source": "EKOTÜRK",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "EKOTÜRK",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVER4amJMaUVob0NQUzB2TmJIajZmY1FYRXZUdlZuMzAyaTQ0amdMeWgzcDl6R1ZXWVdyVzMwZTlyTGFNX0Utd0NfMzRNSWJjaUt0TjBNamdkaC1WN1ZMVUNFWDYwWnV4VnpZaXptc19pNHlyRWUwWmtWUVJjSkwxd2lQSGd2ZmphQnZteEFvNHJTOHF1bmZYOUU4MFNCOC13TUNv?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "6931d55aa619c0a61d15",
+      "title": "Şarj istasyonları okul, hastane ve müstakil binalara da kurulabilecek",
+      "url": "https://www.trthaber.com/haber/ekonomi/sarj-istasyonlari-okul-hastane-ve-mustakil-binalara-da-kurulabilecek-966131.html",
+      "published": "2026-12-10T17:21:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Çevre, Şehircilik ve İklim Değişikliği Bakanlığının hazırladığı yönetmelik değişikliğiyle şarj istasyonlarının kurulabileceği alanlar genişletildi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/sarj-istasyonlari-okul-hastane-ve-mustakil-binalara-da-kurulabilecek-966131.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "6de3fbfb6fb0a37bb426",
+      "title": "Kültür ve Turizm Bakanlığı Özel Ödülleri'nin bu yılki sahipleri açıklandı",
+      "url": "https://www.trthaber.com/haber/kultur-sanat/kultur-ve-turizm-bakanligi-ozel-odullerinin-bu-yilki-sahipleri-aciklandi-966130.html",
+      "published": "2026-12-10T17:11:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Kültür ve Turizm Bakanı Mehmet Nuri Ersoy, 2026 yılı Kültür ve Turizm Bakanlığı Özel Ödülleri'ni alanlar belli oldu. Türkiye Diyanet Vakfı İslam Araştırmaları Merkezi İSAM, Borusan Sanat, Maltepe Musıki Eğitim Vakfı ve Mimar Sinan Güzel Sanatlar Üniversitesi İstanbul Resim ve Heykel Müzesinin layık görüldüğünü açıkladı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/kultur-sanat/kultur-ve-turizm-bakanligi-ozel-odullerinin-bu-yilki-sahipleri-aciklandi-966130.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "0282c5bcd053660bdae1",
+      "title": "Özdağ’dan asgari ücret için 52 bin TL talebi!",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3dqM1pQS3VhVnROd2lTT01ISkRvRG10RVk0NjhmNFVvVkpjYzJGdzRsaThUdjlhYkRVQ1lQWVdjYmdzMS1CNzlUR19vMkJiVTJpc1hfaUFlT3g5RmI3aWhJT2lsVVJuazlISkwzMmprdFY0b2ZjMVpYdmZNWVh3bkpMQkpOZw?oc=5",
+      "published": "2026-12-10T17:03:00+03:00",
+      "source": "İzmir’de Son Dakika",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye",
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "İzmir’de Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOX3dqM1pQS3VhVnROd2lTT01ISkRvRG10RVk0NjhmNFVvVkpjYzJGdzRsaThUdjlhYkRVQ1lQWVdjYmdzMS1CNzlUR19vMkJiVTJpc1hfaUFlT3g5RmI3aWhJT2lsVVJuazlISkwzMmprdFY0b2ZjMVpYdmZNWVh3bkpMQkpOZw?oc=5"
+        },
+        {
+          "name": "Ayandon",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYVpRX01wQ3FWaHgwcDc4ZFVnR19CMW1PTjQwWTN5SElhbVU3a2Y0X1FXY0kxLTNWWDNRLWVoc1g4bGRxTHhXZkNlZnhNaDFUWVBLY3JMZHdaTk5ISkJxdW95ejZOOGtFNUFNRi1YdGZ6dWNkN3BjdHp3UGtjZzZNbEpIcUxjeklVTk9nYlRBU3M1SlRONlZYUXF30gGaAUFVX3lxTFBhWlFfTXBDcVZoeDBwNzhkVWdHX0IxbU9ONDBZM3lISWFtVTdrZjRfUVdjSTEtM1ZYM1EtZWhzWDhsZHFMeFdmQ2VmeE1oMVRZUEtjckxkd1pOTkhKQnF1b3l6Nk44a0U1QU1GLVh0Znp1Y2Q3cGN0endQa2NnNk1sSkhxTGN6SVVOT2diVEFTczVKVE42VlhRcXc?oc=5"
+        },
+        {
+          "name": "Ayandon",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeHZnb1BfS1ZZUXNCU2xfNFVBODhvdFBlSHppMFg1bTRJTVQ4S3c3OXJDeWZKUEJHcy14RG9TVTlWTnhNMWNyc1hOZF80NGlYSWlWc2tWSnJ5ZTJEdDFuUjRqNm1DSzlSTGM0RXhrWUtrTWcyOVpZWnhKNXFpcDc5a1MyVjVzTWllclRDc9IBmgFBVV95cUxQYVpRX01wQ3FWaHgwcDc4ZFVnR19CMW1PTjQwWTN5SElhbVU3a2Y0X1FXY0kxLTNWWDNRLWVoc1g4bGRxTHhXZkNlZnhNaDFUWVBLY3JMZHdaTk5ISkJxdW95ejZOOGtFNUFNRi1YdGZ6dWNkN3BjdHp3UGtjZzZNbEpIcUxjeklVTk9nYlRBU3M1SlRONlZYUXF3?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "3e1f0486a4b4b8b62de9",
+      "title": "İnsan Hakları Evrensel Beyannamesi 78 yaşında: 1948'de verilen söz hala tutulmadı",
+      "url": "https://www.trthaber.com/haber/dunya/insan-haklari-evrensel-beyannamesi-78-yasinda-1948de-verilen-soz-hala-tutulmadi-966128.html",
+      "published": "2026-12-10T17:01:00+03:00",
+      "source": "TRT Haber",
+      "summary": "BM Genel Kurulu'nun 10 Aralık 1948'de kabul ettiği İnsan Hakları Evrensel Beyannamesi'nin üzerinden 78 yıl geçti. Gazze'den Sudan'a, Myanmar'dan Keşmir'e uzanan krizler, beyannamede verilen sözün hala kağıt üzerinde kaldığını gösteriyor.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/insan-haklari-evrensel-beyannamesi-78-yasinda-1948de-verilen-soz-hala-tutulmadi-966128.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "6e207d5bf0aea46467e0",
+      "title": "Özdağ: Asgari ücret ilk altı ay için 52 bin TL olmalı",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVDkzU19tTEhCMWhVUG9lMDl5cXRJS1dxYnFWV0VsVzZ3dllCRkwtUlVSZWIwTGlkdHpkNmxKMmpuRTZCZEo2TVJYOFJ4WDJ6RHhubFRaQUt3encySkdYdmJ5WXYtbHlMQ2UtbHRWR04ya0c0OVhvX0Rtdm1oVVB2MGdHWnY?oc=5",
+      "published": "2026-12-10T17:00:38+03:00",
+      "source": "hibya.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "hibya.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVDkzU19tTEhCMWhVUG9lMDl5cXRJS1dxYnFWV0VsVzZ3dllCRkwtUlVSZWIwTGlkdHpkNmxKMmpuRTZCZEo2TVJYOFJ4WDJ6RHhubFRaQUt3encySkdYdmJ5WXYtbHlMQ2UtbHRWR04ya0c0OVhvX0Rtdm1oVVB2MGdHWnY?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "3596b0fa9d8c4ee64909",
+      "title": "Meteorolojiden bazı iller için kuvvetli kar uyarısı",
+      "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-bazi-iller-icin-kuvvetli-kar-uyarisi-966129.html",
+      "published": "2026-12-10T17:00:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Meteoroloji Genel Müdürlüğü, yurdun doğu kesimleri ile Bolu, Eskişehir, Kütahya, Afyonkarahisar, Uşak çevreleri ile Bursa'nın güneydoğusu ve Bilecik'in güneyi için kuvvetli kar uyarısında bulundu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/turkiye/meteorolojiden-bazi-iller-icin-kuvvetli-kar-uyarisi-966129.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "97f5376959ef23fdba2e",
+      "title": "İletişim Başkanı Duran: 8 yılda CİMER'e 41 milyondan fazla başvuru oldu",
+      "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-8-yilda-cimere-41-milyondan-fazla-basvuru-oldu-966127.html",
+      "published": "2026-12-10T16:50:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İletişim Başkanı Burhanettin Duran, 2026 yılında şu ana kadar CİMER'e 7 milyon başvuru olduğunu belirterek, \"2018'den bu yana yapılan başvuru sayısı ise 41 milyonu aştı. Bizler, bu başvuruları hızla işleme alıyoruz ve yüzde 96'sını cevaplandırdık\" dedi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-duran-8-yilda-cimere-41-milyondan-fazla-basvuru-oldu-966127.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "e3b9fe9f70503760d06a",
+      "title": "Basın İlan Kurumu Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik Resmi Gazete'de",
+      "url": "https://www.trthaber.com/haber/gundem/basin-ilan-kurumu-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-resmi-gazetede-966126.html",
+      "published": "2026-12-10T16:50:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Basın İlan Kurumu BİK Genel Müdürlüğünce hazırlanan \"Basın İlan Kurumu Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik\" Resmi Gazete'de yayımlandı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/basin-ilan-kurumu-yonetmeliginde-degisiklik-yapilmasina-dair-yonetmelik-resmi-gazetede-966126.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "fef2f00592f0a63ff526",
+      "title": "Ahmet Türk ve Sofya Alağaş görevlerine iade edildi",
+      "url": "https://www.trthaber.com/haber/gundem/ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi-966125.html",
+      "published": "2026-12-10T16:48:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İçişleri Bakanlığı, Mardin Büyükşehir Belediye Başkanı Ahmet Türk ile Siirt Belediye Başkanı Sofya Alağaş'ın görevlerine iade edildiğini duyurdu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/ahmet-turk-ve-sofya-alagas-gorevlerine-iade-edildi-966125.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "ff165d2f8bb0d0f81ae4",
+      "title": "112'ye yapılan ihbar 2,5 milyon liralık dolandırıcılığı engelledi",
+      "url": "https://www.trthaber.com/haber/turkiye/112ye-yapilan-ihbar-25-milyon-liralik-dolandiriciligi-engelledi-966124.html",
+      "published": "2026-12-10T16:44:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Aydın'ın Efeler ilçesinde telefonda kendini polis ve savcı olarak tanıtan kişilere 2 milyon 500 bin lirasını vermek için bankadan para çekmeye giden kişi, yakınlarının ihbarı sayesinde dolandırılmaktan kurtuldu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/turkiye/112ye-yapilan-ihbar-25-milyon-liralik-dolandiriciligi-engelledi-966124.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "30966c7b12ff06027d91",
+      "title": "ABD'de enflasyon verileri açıklandı",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOczhHbWtJRmM4SVpMMXpIZTU0di1VcHZENm9rZXp2ei0xWTQzSEhlbHJzWmx6VEtMZXhHWXNMWjVOczc0Q25DR2pIU0pPazlZM3J0emM3Ukpid3hUQ0RReFNoR25rbkRMbmc1VmtYRHNUNGUzaWIxbXpEdjIzc3A5UkNR?oc=5",
+      "published": "2026-12-10T16:41:53+03:00",
+      "source": "Yeni Şafak",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOczhHbWtJRmM4SVpMMXpIZTU0di1VcHZENm9rZXp2ei0xWTQzSEhlbHJzWmx6VEtMZXhHWXNMWjVOczc0Q25DR2pIU0pPazlZM3J0emM3Ukpid3hUQ0RReFNoR25rbkRMbmc1VmtYRHNUNGUzaWIxbXpEdjIzc3A5UkNR?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "341cb82b4855a71ae0d0",
+      "title": "Katil İsrail ordusunun Gazze'de çadırlara ateş açması sonucu 3 yaşındaki Filistinli çocuk hayatını kaybetti",
+      "url": "https://www.trthaber.com/haber/dunya/katil-israil-ordusunun-gazzede-cadirlara-ates-acmasi-sonucu-3-yasindaki-filistinli-cocuk-hayatini-kaybetti-966123.html",
+      "published": "2026-12-10T16:34:00+03:00",
+      "source": "TRT Haber",
+      "summary": "İsrail ordusunun ateşkese rağmen Gazze Şeridi'nde sürdürdüğü saldırılarında 3 yaşındaki Filistinli çocuk hayatını kaybetti.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/katil-israil-ordusunun-gazzede-cadirlara-ates-acmasi-sonucu-3-yasindaki-filistinli-cocuk-hayatini-kaybetti-966123.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "42bac661711fc0888e05",
+      "title": "Türkiye ile Kanada arasındaki STA müzakerelerinin ilk turu tamamlandı",
+      "url": "https://www.trthaber.com/haber/ekonomi/turkiye-ile-kanada-arasindaki-sta-muzakerelerinin-ilk-turu-tamamlandi-966122.html",
+      "published": "2026-12-10T16:29:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Ticaret Bakanlığı, Türkiye ile Kanada arasındaki serbest ticaret anlaşması STA müzakerelerinin ilk turunun başarıyla tamamlandığını açıkladı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/turkiye-ile-kanada-arasindaki-sta-muzakerelerinin-ilk-turu-tamamlandi-966122.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "af563ef918f76117b5ba",
+      "title": "Son seçim anketinde partilerin oy oranları belli oldu: AKP ve YENİ Parti arasındaki fark dikkat çekti",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWWYxTU1peW9kdXQwa1lkRjh2RUUxamZJY24xUWNWMjJKb2czbm1fSlhHd2xfY0t2UXdPOVpzbzhFZkJrREZlZDR4NFB5WUdYNkwzWUZoOURsbW9raHY2WUh4LVlqT2FVelZEZGl6azg3dUEyUmlCY2h1QTlETlJnN1dmZHhsMVlzZ2pkekJGaGFsU2FxSGxlTm0zeTJzbjdoelBRZUFNb1ZoUlJKRVZTUTdlYnJNX01Wc3RzS1RyM1hLNEZCTXpxa2JraTNqYl9waXR5Q2xFQnNVZmc5WlpR?oc=5",
+      "published": "2026-12-10T16:26:00+03:00",
+      "source": "Cumhuriyet",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Cumhuriyet",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNWWYxTU1peW9kdXQwa1lkRjh2RUUxamZJY24xUWNWMjJKb2czbm1fSlhHd2xfY0t2UXdPOVpzbzhFZkJrREZlZDR4NFB5WUdYNkwzWUZoOURsbW9raHY2WUh4LVlqT2FVelZEZGl6azg3dUEyUmlCY2h1QTlETlJnN1dmZHhsMVlzZ2pkekJGaGFsU2FxSGxlTm0zeTJzbjdoelBRZUFNb1ZoUlJKRVZTUTdlYnJNX01Wc3RzS1RyM1hLNEZCTXpxa2JraTNqYl9waXR5Q2xFQnNVZmc5WlpR?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "4b847f39fd8e067dd0d7",
+      "title": "Bakan Kurum: Türkiye’nin gücü kardeşliği ve sağlam cephesi",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUFEbVBKa2d1dVVIV0p3UDhfcWo5NGNNVGNxRTdreFpON1NTM3IxV3hIT3ZXNnYtM0xuaXlySUg1cm9sNDJQc1RGWlY4T1NGZU1WcVd5NWpZWmw2YUFPZUFZQzBBTnBsTGNpX2h2R3BOd0tYVUxyeG1VaUoxNFcwM05oRTJYQXBLRVZhSFg3MWVDM0N1c3ZTMzJOakI?oc=5",
+      "published": "2026-12-10T16:25:22+03:00",
+      "source": "https://www.ensondakika.com.tr/",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "https://www.ensondakika.com.tr/",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPSUFEbVBKa2d1dVVIV0p3UDhfcWo5NGNNVGNxRTdreFpON1NTM3IxV3hIT3ZXNnYtM0xuaXlySUg1cm9sNDJQc1RGWlY4T1NGZU1WcVd5NWpZWmw2YUFPZUFZQzBBTnBsTGNpX2h2R3BOd0tYVUxyeG1VaUoxNFcwM05oRTJYQXBLRVZhSFg3MWVDM0N1c3ZTMzJOakI?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "666f0d18c267feafa2ae",
+      "title": "Bekir Bozdağ'ın vefatının ardından Zafer Partisi'nden çirkin paylaşım! İYİ Parti lideri taziye mesajı yayımlamıştı",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUk83UU5FWmh3TXFRM0V6X2Jua0FqS3l0YXNtWFpqZVRVbmpTbE1JaUtCTlloMDhRMGR5dTVLdTRjN2dGR0hnbmNpVS1DM0JtOW9qWFNuSDNRQjY2MXZnMXk3ZUppRWdfVXZNWFZ6SzYxYV9RVnF5ZUgxRC13cjE5SG4weFUzVERhamFlcmxLS19UaE1NS1NaYkpLTTlOUkV1UDZiVVl2NHpjTXFHMjV1OVVfc280WGVycm4ydWlwRVhaVENLQk5hNFN1aWtoaE0?oc=5",
+      "published": "2026-12-10T16:15:50+03:00",
+      "source": "Türkiye Gazetesi",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Türkiye Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNUk83UU5FWmh3TXFRM0V6X2Jua0FqS3l0YXNtWFpqZVRVbmpTbE1JaUtCTlloMDhRMGR5dTVLdTRjN2dGR0hnbmNpVS1DM0JtOW9qWFNuSDNRQjY2MXZnMXk3ZUppRWdfVXZNWFZ6SzYxYV9RVnF5ZUgxRC13cjE5SG4weFUzVERhamFlcmxLS19UaE1NS1NaYkpLTTlOUkV1UDZiVVl2NHpjTXFHMjV1OVVfc280WGVycm4ydWlwRVhaVENLQk5hNFN1aWtoaE0?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "6a93bb9f0b769d1312bd",
+      "title": "Ümit Özdağ: Asgari ücret yılda iki kez belirlenip 52 bin TL olmalı",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3F2eDhFZE5YVTlNeWVWdlVsT1pfZ0pOdjU1d18yV0x5TEVoVXVnOVdyc2hyMVgtRW1hRmhUUnZZTE05ZWtTZ1JFOFROa0JfM2R5Sjl3VlllbTV4REZNdDdqdWphWGU0cG9TVUFNY2NyMEJWOUhadUt0SGZERVctLURhVDdNX0MwRjVDYW5XZzcxbFVvTnFxbmNwazNTUXRxZDZ2UHhB?oc=5",
+      "published": "2026-12-10T16:06:45+03:00",
+      "source": "Haber Gündemim",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye",
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Haber Gündemim",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3F2eDhFZE5YVTlNeWVWdlVsT1pfZ0pOdjU1d18yV0x5TEVoVXVnOVdyc2hyMVgtRW1hRmhUUnZZTE05ZWtTZ1JFOFROa0JfM2R5Sjl3VlllbTV4REZNdDdqdWphWGU0cG9TVUFNY2NyMEJWOUhadUt0SGZERVctLURhVDdNX0MwRjVDYW5XZzcxbFVvTnFxbmNwazNTUXRxZDZ2UHhB?oc=5"
+        },
+        {
+          "name": "Gazikent27",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV2VZRFZCeFBsaEJyUmxnX2UzY21ENUhmbVB1UmlxSzJjS3h0b3Bqekk2dk82M0g4aHl0MVdpX2Y0cVN3bWlNTC05cV9rb1F3QjFSdHF3M0JkWDQ5Q2pvNnJmcUl5bXg5OWhSTXV0Rk0xN2hGT0RMOHdKTnY5M1dWUnhlOUt5dVBveHd2NHlsV2dnNFNBRk1TMkpIU1JBUU5VcnB6S0I2ZnZKOGVscDhKakpIUQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "575e7c83384d6206eb8d",
+      "title": "AKP'ye geçeceği konuşulan Malatyalı Başkan'dan açıklama geldi",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRldrWENpWGZoNTVYU3FzY25iZkNZVjRKWndvWUNQdlA4MjhYWFhRZWI5U1Q4R1Y3a29qMmhPZ0E5eUlsTkJ1V2JyQ05iVFFYS01INFFtdFlIakFHMUxYcVQxd0NSdmlYVGZKeUtSOHIyZEpPWjJROU93d3FoRE8zOFBMUGdDMTJDa2FmajRGN1pNdlhWYWJwX2JRcjYtcHAxa0FmS3Z1cU52X0ZKM0REWtIBtgFBVV95cUxPcmY4WWxUTnp6amxYS0R5cXBGaklXeGZaQ21aWFF4cFdQZzM2bS1vYVZ3a0diYmJ0LWt0TTBaMlBnSDdDZEVUcEczSDhqNnpoWkdoM3FaTkx1cTFiYXU1eW50WW04RmJSaF9VOENZY284TlBtMVloUDZ2cHdpUGY2ZzFFaWZndFgxanZSRkdJWFgyaTJ2aXNmdF9NQWQ1UTlJQkphYzJ2ZEFuNVBMTW5yZllMSjRYQQ?oc=5",
+      "published": "2026-12-10T16:03:29+03:00",
+      "source": "Malatya Kalite Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Malatya Kalite Haber",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRldrWENpWGZoNTVYU3FzY25iZkNZVjRKWndvWUNQdlA4MjhYWFhRZWI5U1Q4R1Y3a29qMmhPZ0E5eUlsTkJ1V2JyQ05iVFFYS01INFFtdFlIakFHMUxYcVQxd0NSdmlYVGZKeUtSOHIyZEpPWjJROU93d3FoRE8zOFBMUGdDMTJDa2FmajRGN1pNdlhWYWJwX2JRcjYtcHAxa0FmS3Z1cU52X0ZKM0REWtIBtgFBVV95cUxPcmY4WWxUTnp6amxYS0R5cXBGaklXeGZaQ21aWFF4cFdQZzM2bS1vYVZ3a0diYmJ0LWt0TTBaMlBnSDdDZEVUcEczSDhqNnpoWkdoM3FaTkx1cTFiYXU1eW50WW04RmJSaF9VOENZY284TlBtMVloUDZ2cHdpUGY2ZzFFaWZndFgxanZSRkdJWFgyaTJ2aXNmdF9NQWQ1UTlJQkphYzJ2ZEFuNVBMTW5yZllMSjRYQQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "c3d75fac43560f6cfdab",
+      "title": "Tokat Belediye Başkanı Yazıcıoğlu'ndan Bakan Kurum'a teşekkür: Bir tarih yazıldı, tarih!",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUnpobzZ1d0lfYTRnQmlDdGlwSTRnczl1SlBNTDVFZm9kWlFBd2otNkZHWG5WSXA4Zy1VV3cyVVJiRDBEYnR6TGdKTVFFdUpBU1pfbkxJc25RYnc1TFFxcGEzYUJTZTcwVXl4YjBuajIzektzSWlyRVYwLVVST0VRR3F4dDFQLTBvQlVLa3JXM3NhSzNmSHlMZGZaa2Z6YlMwN3pobjh1eG50NURGUGR1UU1UNzhQY2NWM3Z3LVRrWEVGZw?oc=5",
+      "published": "2026-12-10T16:00:00+03:00",
+      "source": "Yeni Şafak",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUnpobzZ1d0lfYTRnQmlDdGlwSTRnczl1SlBNTDVFZm9kWlFBd2otNkZHWG5WSXA4Zy1VV3cyVVJiRDBEYnR6TGdKTVFFdUpBU1pfbkxJc25RYnc1TFFxcGEzYUJTZTcwVXl4YjBuajIzektzSWlyRVYwLVVST0VRR3F4dDFQLTBvQlVLa3JXM3NhSzNmSHlMZGZaa2Z6YlMwN3pobjh1eG50NURGUGR1UU1UNzhQY2NWM3Z3LVRrWEVGZw?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "57e41bfb782a5ece6a11",
+      "title": "Zafer Partisi, hayatını kaybeden Bekir Bozdağ için aşağılık paylaşımda bulundu! Ümit Özdağ ise seyretti!",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVGVwN25lRHlQUFo1QVlxWm9FdmFTVlRVbXp6eTJmNDc3cENxWjBReHBfMG9TRW1xNHVJOVp6S0pRUV9Ra2xYT0NDbkVKTGxQYjFLMDFEZF9URHZ1MU1aRkxmbVhzaVZwaW5JOWtvRDJYenVOR0ZuTkx3Y0pwTUlLejJDRk9WSE1wQ0hiRDdkT2dRY3lTZXh6am9hTUY1SjM2TWlmTTc2dTNybldnR1RFTUQxS3dCSEpqTG1DUzc5U28tVmtIZWI3UWNlbzJYUUxrUkUzeU9aRQ?oc=5",
+      "published": "2026-12-10T15:59:10+03:00",
+      "source": "Türkgün",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Türkgün",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOVGVwN25lRHlQUFo1QVlxWm9FdmFTVlRVbXp6eTJmNDc3cENxWjBReHBfMG9TRW1xNHVJOVp6S0pRUV9Ra2xYT0NDbkVKTGxQYjFLMDFEZF9URHZ1MU1aRkxmbVhzaVZwaW5JOWtvRDJYenVOR0ZuTkx3Y0pwTUlLejJDRk9WSE1wQ0hiRDdkT2dRY3lTZXh6am9hTUY1SjM2TWlmTTc2dTNybldnR1RFTUQxS3dCSEpqTG1DUzc5U28tVmtIZWI3UWNlbzJYUUxrUkUzeU9aRQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "6e3f004852af59d8e82f",
+      "title": "Ümit Özdağ'dan Tuncer Bakırhan'a sert tepki: \"Bu ağız PKK ağzıdır, terör ağzıdı..",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzJBTzFrSHkycWZaa0I0SGY4Vkd4bzFDSHV1QzJfR0R0TmNyTXZyakJKMGtrNHRvTjRwVmwzS2oydXdlcFllSTFnV2hxWFJkM3ZnQlpsdmx3LUhFa0c0U24ybDBLTWZuZmlmeDRnMTJ1XzlwbHo4WGJLUncyTUxSWi1HSWEwbzd4S0lCMnRmYXZWMlR5MjJZVlVlcmRCTkFYU29ONTA4ZjRVT0xWWkVoOEpzT0Jic00tU1E?oc=5",
+      "published": "2026-12-10T15:57:00+03:00",
+      "source": "ABC Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "ABC Haber",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNzJBTzFrSHkycWZaa0I0SGY4Vkd4bzFDSHV1QzJfR0R0TmNyTXZyakJKMGtrNHRvTjRwVmwzS2oydXdlcFllSTFnV2hxWFJkM3ZnQlpsdmx3LUhFa0c0U24ybDBLTWZuZmlmeDRnMTJ1XzlwbHo4WGJLUncyTUxSWi1HSWEwbzd4S0lCMnRmYXZWMlR5MjJZVlVlcmRCTkFYU29ONTA4ZjRVT0xWWkVoOEpzT0Jic00tU1E?oc=5"
+        },
+        {
+          "name": "Elips Haber",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNeG5kbkxRdWJlbHloN0NiZFFVbnh6QVdnSkdHU0x0ZWFCYjl6WTBOemVEYnJtanFiUWZfUDYtS3FKR2lhaTR3TDVET2NySXBRcjY1MWRRMHE1a2ZHQ0RQSnJzRUFZZnBSdThON0h5MWVSbk1zMXBDM0doVGoxM3BIcU9Va0JwM1R1R2VrV3hXTDIwcFR4bHc?oc=5"
+        },
+        {
+          "name": "Yeniçağ Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDVtUU5SYlhoZ0hDOXNtWmx5YlBMdDk4T1JvcHBqcXg4aWQ4OFlVT05LeThkNzR4eGhsRUFNWmZXUHN1dU83VFJNQ21vSnlOTTRpWjJJYk95RzVLZmkyVmhsSzJWd1RpY2VWSGJjaVNaZWlNX29kZUlaeFlUNmRVX19mVURuS2JZTjQxUmdBanNLZ0ZPRFh6R2dTVkcxQm94NTZ3RkxWYmNmMDEyTVE?oc=5"
+        },
+        {
+          "name": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNS19PLXVJNERPSjc5c1pya2Y2RHpraVZ3NElydlAzd2RSX2I0a09JeTFOVlpWN3F6aHBXNkdoVlpuX3VNMEtRMGY3STV2MXRPUVlpM0d5ZGlicG9iWkNvakNkLXE5RF80UzF3Xy1XUVBvck8teU5kZjh0S0I0cV9FZ0l2WkN1NFJzMVBHM2FSTmpzMXMyZlIwSmFTd3BwbGxQ0gGcAUFVX3lxTE9GSTNfWmJub1RXSldNQTlZd2NHQTNJcFk3emdUdmxYMnNEb3VqYXhlQXRBdDNLMllSbHQtVTRxdUZfRUNsUi16ZDNrVGRscXhvdWFfMXNqakxIbXBVT2JJdmh2ejZzaHcybTZvZGhvSzlTVWZkWEgtSkpNUXRFNG9LM1N5Qy1fd0RUY0hhMENDRmNPTXBzajFFajMtRg?oc=5"
+        },
+        {
+          "name": "Haberler",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPN3lDYWZ0WUx3TFllWG1rR2VKY2RDSnpXNnFOWW5YdnNXcEZ5VmNUSUw4aDNpT05XU0dDN29LZDhZd05YV2RwaXZ1VzJyNnd6WndRV3pPeUNWUjRhMnEwcW9JV2ZrVHVtVWNNWDhoaWhGUU4xaUppeThVOVFZRjFrTC1Wd2RIVkhjSFg5NXk0a1UtWU5veXFR0gGXAUFVX3lxTE83eUNhZnRZTHdMWWVYbWtHZUpjZENKelc2cU5Zblh2c1dwRnlWY1RJTDhoM2lPTldTR0M3b0tkOFl3TlhXZHBpdnVXMnI2d3pad1FXek95Q1ZSNGEycTBxb0lXZmtUdW1VY01YOGhpaEZRTjFpSml5OFU5UVlGMWtMLVZ3ZEhWSGNIWDk1eTRrVS1ZTm95cVE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "c7d90a0abe57c2c9aa5f",
+      "title": "Bakan Memişoğlu: 11 yeni şehir hastanesi daha planlıyoruz",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1pISkx5OXd4TGdFSDI1UW1XMUEtbVdkb1JXOUV0MWJMYlplQ21BcVJZR3RabUdSU2ZTM1JNSEZlTTVWZlJETzNUQUFNdGxXeElCcG8wbFJvRmtTVGs3UktlWDltTlduN3phWUVhbnp3bm5xSlpEYUxmeGZ4OTMza2ZOS2NzYkc2M29KREh4RVNCWlJWWjc3WWtSM3NzN3FxUlHSAaoBQVVfeXFMTzZHYndCaHB5eldHNS1SaE9idEU0d01SdUdPSjdxUGx2b29tYmNSMUJiUTgxTDM1NXNXbmZ0NTF4N0RvS0l3dVozcTdmZDRZU1VTWVNMV3NnWVdSYUw4eFhwTVVMZ2FVQ2NZeERGMGFuR05TVktZNmJ1ZTRmcUgtMkw0MXgzYkVnSDNXMzJHd3VReVpyQWFaYU00TTh2VXFlaEdWQjM2cFN5aEE?oc=5",
+      "published": "2026-12-10T15:55:00+03:00",
+      "source": "Memurlar.Net",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Memurlar.Net",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ1pISkx5OXd4TGdFSDI1UW1XMUEtbVdkb1JXOUV0MWJMYlplQ21BcVJZR3RabUdSU2ZTM1JNSEZlTTVWZlJETzNUQUFNdGxXeElCcG8wbFJvRmtTVGs3UktlWDltTlduN3phWUVhbnp3bm5xSlpEYUxmeGZ4OTMza2ZOS2NzYkc2M29KREh4RVNCWlJWWjc3WWtSM3NzN3FxUlHSAaoBQVVfeXFMTzZHYndCaHB5eldHNS1SaE9idEU0d01SdUdPSjdxUGx2b29tYmNSMUJiUTgxTDM1NXNXbmZ0NTF4N0RvS0l3dVozcTdmZDRZU1VTWVNMV3NnWVdSYUw4eFhwTVVMZ2FVQ2NZeERGMGFuR05TVktZNmJ1ZTRmcUgtMkw0MXgzYkVnSDNXMzJHd3VReVpyQWFaYU00TTh2VXFlaEdWQjM2cFN5aEE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "7ea844a063f514ae0254",
+      "title": "MEB'den Yapay Zeka Kavramları ve Terimler Sözlüğü",
+      "url": "https://www.trthaber.com/haber/egitim/mebden-yapay-zeka-kavramlari-ve-terimler-sozlugu-966120.html",
+      "published": "2026-12-10T15:49:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Milli Eğitim Bakanlığınca MEB yapay zeka alanında ortak terminoloji oluşturmak ve kavramların eğitim bağlamında doğru anlaşılmasını sağlamak amacıyla hazırlanan \"Yapay Zeka Kavramları ve Terimler Sözlüğü\" yayımlandı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/egitim/mebden-yapay-zeka-kavramlari-ve-terimler-sozlugu-966120.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "823a097d06fd73eb8922",
+      "title": "Bakan Bolat: Türkiye ile Arap Dünyası Arasında 84,4 Milyar Dolarlık Ticaret Köprüsü",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVRpbjY2ZEJ1WXRDOWpMY3NSMWtrMzZLTWtHYUxhYTN3LU5HYklHLVFqZTVyYzZENDBHV1FuYVZjUmxRTFJ3YmtkUl82Y0MwekNJNkYzbXBHdTJiT3ptVlNLMFU3YzhlcThEc20xd3AwWkdzcHVOdDJLQzJXZFhBUzdRRl9YU19TUWtmZWdoMkZUaGtDcEppeG5TODdJQzN3NDBkbGRfS0ozcGtF?oc=5",
+      "published": "2026-12-10T15:49:00+03:00",
+      "source": "İşin Detayı Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "İşin Detayı Haber",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVRpbjY2ZEJ1WXRDOWpMY3NSMWtrMzZLTWtHYUxhYTN3LU5HYklHLVFqZTVyYzZENDBHV1FuYVZjUmxRTFJ3YmtkUl82Y0MwekNJNkYzbXBHdTJiT3ptVlNLMFU3YzhlcThEc20xd3AwWkdzcHVOdDJLQzJXZFhBUzdRRl9YU19TUWtmZWdoMkZUaGtDcEppeG5TODdJQzN3NDBkbGRfS0ozcGtF?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "0cf6519a5e28109c7749",
+      "title": "Singapur'da havalimanı şirketine siber saldırı: Yaklaşık 1,7 milyon yolcunun verisi çalındı",
+      "url": "https://www.trthaber.com/haber/dunya/singapurda-havalimani-sirketine-siber-saldiri-yaklasik-17-milyon-yolcunun-verisi-calindi-966119.html",
+      "published": "2026-12-10T15:42:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Singapur Changi Havalimanı'nı işleten Changi Airport Group CAG şirketine yönelik siber saldırı sonucunda yaklaşık 1,7 milyon yolcunun kişisel bilgileri çalındı.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/singapurda-havalimani-sirketine-siber-saldiri-yaklasik-17-milyon-yolcunun-verisi-calindi-966119.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "53e74dca0352d261d0a4",
+      "title": "Son ankette büyük sıçrama! Dibe vuran parti 3. sıraya yükseldi",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmFNbEpJajd6c2lydEJ0eVRuclZVUlRlenVJdjEwUzFCRVJ6SUFTWEx5TDRiZFVZVmlFUndPZlFjOUkxUmduUEU4WXEwN0o1MExTNGQ0ZV9SU2x2WHQ0WWtnVVlEbnQ5SnljRTNtVzhobGRGUnQtLTFHYkFEMjRiX1pVNXJ0aU1IWHJkdDhpQjR5b0Ri0gGUAUFVX3lxTE02YU1sSklqN3pzaXJ0QnR5VG5yVlVSVGV6dUl2MTBTMUJFUnpJQVNYTHlMNGJkVVlWaUVSd09mUWM5STFSZ25QRThZcTA3SjUwTFM0ZDRlX1JTbHZYdDRZa2dVWURudDlKeWNFM21XOGhsZEZSdC0tMUdiQUQyNGJfWlU1cnRpTUhYcmR0OGlCNHlvRGI?oc=5",
+      "published": "2026-12-10T15:40:32+03:00",
+      "source": "Son Dakika",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNmFNbEpJajd6c2lydEJ0eVRuclZVUlRlenVJdjEwUzFCRVJ6SUFTWEx5TDRiZFVZVmlFUndPZlFjOUkxUmduUEU4WXEwN0o1MExTNGQ0ZV9SU2x2WHQ0WWtnVVlEbnQ5SnljRTNtVzhobGRGUnQtLTFHYkFEMjRiX1pVNXJ0aU1IWHJkdDhpQjR5b0Ri0gGUAUFVX3lxTE02YU1sSklqN3pzaXJ0QnR5VG5yVlVSVGV6dUl2MTBTMUJFUnpJQVNYTHlMNGJkVVlWaUVSd09mUWM5STFSZ25QRThZcTA3SjUwTFM0ZDRlX1JTbHZYdDRZa2dVWURudDlKeWNFM21XOGhsZEZSdC0tMUdiQUQyNGJfWlU1cnRpTUhYcmR0OGlCNHlvRGI?oc=5"
+        },
+        {
+          "name": "Son Dakika",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8zUzVjUmR1SUk1VF9NLXRqTlU4OFpfRFg1eWM3ZGdwMGt1WWZSV2U3R0RvWF92V29rNlMtYmt4emhpcUFOTXdwLUhXcm5mTjVUeFhUYWN4N0U?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "8d23ef37bbd83a81f1c4",
+      "title": "Özdağ: 2027 bütçesi yoksulluk ve gelir adaletsizliği bütçesi",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGU4X1M2QXdLbnB5X1g4S29za0ZFWFN0b2lEXzdIQ2FYSWlDdmVDX19kQjA0Nkc4ZmdUckl1RHVaZ3dwNVEwMEFRTHhBNUxhVkR3U0k0ZkQtRE5GMk1tbmpvOXJoMF9IUnRwZkNjYWZRSkJEOU84TUp4UElxVmRDUlJsVEVGOEtpZkVSNzJFcEZWY3ZMUFdJZDI0Wk03UEk?oc=5",
+      "published": "2026-12-10T15:35:09+03:00",
+      "source": "Afyon Star Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Afyon Star Haber",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeGU4X1M2QXdLbnB5X1g4S29za0ZFWFN0b2lEXzdIQ2FYSWlDdmVDX19kQjA0Nkc4ZmdUckl1RHVaZ3dwNVEwMEFRTHhBNUxhVkR3U0k0ZkQtRE5GMk1tbmpvOXJoMF9IUnRwZkNjYWZRSkJEOU84TUp4UElxVmRDUlJsVEVGOEtpZkVSNzJFcEZWY3ZMUFdJZDI0Wk03UEk?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "2c44e2f670ebd47f1c0b",
+      "title": "Putin: Erdoğan'ın Akkuyu için koyduğu hedefler yerine getirilmekte",
+      "url": "https://www.trthaber.com/haber/dunya/putin-erdoganin-akkuyu-icin-koydugu-hedefler-yerine-getirilmekte-966117.html",
+      "published": "2026-12-10T15:35:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Rusya Devlet Başkanı Vladimir Putin, Cumhurbaşkanı Recep Tayyip Erdoğan'ın Akkuyu Nükleer Güç Santrali'nin NGS inşası için koyduğu hedeflerin yerine getirilmekte olduğunu söyledi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/putin-erdoganin-akkuyu-icin-koydugu-hedefler-yerine-getirilmekte-966117.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "c780bb16bbd77945497c",
+      "title": "Putin'den Akkuyu Nükleer Santrali açıklaması: Cumhurbaşkanı Erdoğan'ın hedefleri yerine getiriliyor",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYlNJaW5LYlNwM3hnUDluMlJXeTlVNFMxbkwxeXZ5bEhheUw5SUZLdm1SUzBFT25qelJpREozcFAwa3Jlb3doQmhQdGk0dEdvanJsMWZ6R2N4Y3ZfXzNDcFB0UDFDX3dfWUZjc0dSU2JMdHhvMW15aE5oMDBvYWRDaEVGRE5sdlgwZ3Flcm9jLWJwUW85OURiUEJ1QTJZUEw0RjdHbDdUSnlHTGZiSVIwazlLSVc5SVlUel84Zl9CRUM3bWpvTUdFdnQ4OEJjTlRmQUt0WQ?oc=5",
+      "published": "2026-12-10T15:33:47+03:00",
+      "source": "Yeni Şafak",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYlNJaW5LYlNwM3hnUDluMlJXeTlVNFMxbkwxeXZ5bEhheUw5SUZLdm1SUzBFT25qelJpREozcFAwa3Jlb3doQmhQdGk0dEdvanJsMWZ6R2N4Y3ZfXzNDcFB0UDFDX3dfWUZjc0dSU2JMdHhvMW15aE5oMDBvYWRDaEVGRE5sdlgwZ3Flcm9jLWJwUW85OURiUEJ1QTJZUEw0RjdHbDdUSnlHTGZiSVIwazlLSVc5SVlUel84Zl9CRUM3bWpvTUdFdnQ4OEJjTlRmQUt0WQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "e09b90b543b2944b5dda",
+      "title": "Zafer Partisi’nden Engelsiz Milas İçin 6 Maddelik Çözüm Önerisi",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnlwc1M0dmxsUHJ1X19xd2g1LXIwcGJDYUtHcDVLeHVMOTBDVlBnVklBMXlmczg4ZE15aEMyeVpMYV9TMGNVTFhIaFBSUURDYkRKeXlwLTgzaWplZ2xRUW5iNmJGcHZKVzNzNjNiRDBPMWJ6MF9PU2oxdjRUQzIzNEdXajEzUWw0Y0NYNlBNU0cyaHZvOHc5R3oxSlNhUU9zcFHSAacBQVVfeXFMTVhNcGIwZi1LcWFqS21UNkFuY1Nuall0ZXpBWmZ2dERDeG5hV2diQUw3bWUta3hSb0xubkV0Mi1MZ01ESmNLYkZOVEEtWjRCS25IcGhlRl80Y0hHWloyek1aWTZ0dVVCYWdkd1EyempFS3lqYlBsXzAyTmxsREdwYUtwOVd1amEwQi1NVDJnRUJPVzdVcmJwcDRuT3RiZzM5aXlzYWZfSk0?oc=5",
+      "published": "2026-12-10T15:32:00+03:00",
+      "source": "Haber Milas",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Haber Milas",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdnlwc1M0dmxsUHJ1X19xd2g1LXIwcGJDYUtHcDVLeHVMOTBDVlBnVklBMXlmczg4ZE15aEMyeVpMYV9TMGNVTFhIaFBSUURDYkRKeXlwLTgzaWplZ2xRUW5iNmJGcHZKVzNzNjNiRDBPMWJ6MF9PU2oxdjRUQzIzNEdXajEzUWw0Y0NYNlBNU0cyaHZvOHc5R3oxSlNhUU9zcFHSAacBQVVfeXFMTVhNcGIwZi1LcWFqS21UNkFuY1Nuall0ZXpBWmZ2dERDeG5hV2diQUw3bWUta3hSb0xubkV0Mi1MZ01ESmNLYkZOVEEtWjRCS25IcGhlRl80Y0hHWloyek1aWTZ0dVVCYWdkd1EyempFS3lqYlBsXzAyTmxsREdwYUtwOVd1amEwQi1NVDJnRUJPVzdVcmJwcDRuT3RiZzM5aXlzYWZfSk0?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b2c094aec15e3c9e99bd",
+      "title": "Belçika'da insan haklarının korunmasında uygulama eksiklikleri olduğu ortaya çıktı",
+      "url": "https://www.trthaber.com/haber/dunya/belcikada-insan-haklarinin-korunmasinda-uygulama-eksiklikleri-oldugu-ortaya-cikti-966115.html",
+      "published": "2026-12-10T15:28:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Belçika'da insan haklarının güçlü yasal güvencelere rağmen uygulamada yeterince korunamadığı, özellikle toplumun kırılgan kesimlerinin haklardan yararlanmakta güçlük çektiği bildirildi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/belcikada-insan-haklarinin-korunmasinda-uygulama-eksiklikleri-oldugu-ortaya-cikti-966115.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "49e40efaa7f2bc9db5ed",
+      "title": "Kültürel mal ihracatında en büyük pay el sanatlarının",
+      "url": "https://www.trthaber.com/haber/ekonomi/kulturel-mal-ihracatinda-en-buyuk-pay-el-sanatlarinin-966118.html",
+      "published": "2026-12-10T15:26:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Türkiye'nin el sanatları ürünü ihracatı 2025'te bir önceki yıla göre yüzde 4,7 artarak 10,2 milyar dolara yaklaşırken, bu sektör kültürel mal ihracatının lokomotifi oldu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/kulturel-mal-ihracatinda-en-buyuk-pay-el-sanatlarinin-966118.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "c74980b331770541fd53",
+      "title": "Ukrayna: Rusya'nın, alışveriş merkezine saldırısında 1 sivil öldü, 35 kişi yaralandı",
+      "url": "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-alisveris-merkezine-saldirisinda-1-sivil-oldu-35-kisi-yaralandi-966114.html",
+      "published": "2026-12-10T15:26:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Ukrayna Devlet Acil Durum Servisi DSNS, Rus ordusunun Çernigiv şehrindeki alışveriş merkezine düzenlediği saldırıda bir sivilin hayatını kaybettiğini, 35 kişinin yaralandığını bildirdi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "dunya"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/dunya/ukrayna-rusyanin-alisveris-merkezine-saldirisinda-1-sivil-oldu-35-kisi-yaralandi-966114.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "12238eb55ea8943aea4e",
+      "title": "Emine Erdoğan, Regaip Kandili'ni ve mübarek üç ayları kutladı",
+      "url": "https://www.trthaber.com/haber/gundem/emine-erdogan-regaip-kandilini-ve-mubarek-uc-aylari-kutladi-966113.html",
+      "published": "2026-12-10T15:25:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Cumhurbaşkanı Recep Tayyip Erdoğan'ın eşi Emine Erdoğan, milletin ve İslam aleminin Regaip Gecesi ile mübarek üç aylarını tebrik etti.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/gundem/emine-erdogan-regaip-kandilini-ve-mubarek-uc-aylari-kutladi-966113.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "3e727221be460d7a3827",
+      "title": "Merkez Bankası rezervleri 140,2 milyar dolar oldu",
+      "url": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1402-milyar-dolar-oldu-966112.html",
+      "published": "2026-12-10T15:23:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Türkiye Cumhuriyet Merkez Bankasının TCMB toplam rezervleri, 4 Aralık haftasında bir önceki haftaya göre 3 milyar 592 milyon dolar artışla 140 milyar 249 milyon dolar oldu.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/merkez-bankasi-rezervleri-1402-milyar-dolar-oldu-966112.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "d8d118f7f994c4b28d85",
+      "title": "Bakan Çiftçi’den Türkiye-Azerbaycan-Gürcistan İçişleri Bakanları Toplantısına ilişkin paylaşım",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWG8xRXJYaS1BVDB6dXV2UTVGc3dEcktUUG5lZWVfakV1QzVLRl8wU2tzWW9VNldvQUc2WnU2V2F1QldKLWNpblI4WWd2VGI3SXoxQUNJNU1IRFRmSmk2bWh0a3FETzU0UjBOUURjTFJCQXFDRDBMZ0d5ODhsbmpMaU5PV0dMeTlxQl9LaGc1VGtSak9nZXFBZUVDeDNvLXRSLW9PTUZScWVlc3RycXFjcmR4b3MyVUdWd0dQNDkxZ0llZ0o4NUhwRg?oc=5",
+      "published": "2026-12-10T15:23:00+03:00",
+      "source": "Canlı Gaste",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Canlı Gaste",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQWG8xRXJYaS1BVDB6dXV2UTVGc3dEcktUUG5lZWVfakV1QzVLRl8wU2tzWW9VNldvQUc2WnU2V2F1QldKLWNpblI4WWd2VGI3SXoxQUNJNU1IRFRmSmk2bWh0a3FETzU0UjBOUURjTFJCQXFDRDBMZ0d5ODhsbmpMaU5PV0dMeTlxQl9LaGc1VGtSak9nZXFBZUVDeDNvLXRSLW9PTUZScWVlc3RycXFjcmR4b3MyVUdWd0dQNDkxZ0llZ0o4NUhwRg?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "a74c39f79470e993bc8f",
+      "title": "Rekabet Kurulu, Elektrolux'e soruşturma açtı",
+      "url": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulu-elektroluxe-sorusturma-acti-966110.html",
+      "published": "2026-12-10T15:20:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Rekabet Kurulu, Electrolux Dayanıklı Tüketim Mamulleri Sanayi ve Ticaret AŞ Electrolux hakkında soruşturma açılmasına karar verdi.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/ekonomi/rekabet-kurulu-elektroluxe-sorusturma-acti-966110.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b7c57d78cb5e87fc72e0",
+      "title": "Alanya'da bir depodan 2 tondan fazla bozuk köfte çıktı",
+      "url": "https://www.trthaber.com/haber/turkiye/alanyada-bir-depodan-2-tondan-fazla-bozuk-kofte-cikti-966111.html",
+      "published": "2026-12-10T15:18:00+03:00",
+      "source": "TRT Haber",
+      "summary": "Antalya'nın Alanya ilçesinde yapılan denetimlerde son kullanma tarihi geçmiş 2 bin 42 kilogram et ürünü ele geçirildi. Zabıta ekipleri tarafından teslim alınan ürünler imha edilecek.",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TRT Haber",
+          "url": "https://www.trthaber.com/haber/turkiye/alanyada-bir-depodan-2-tondan-fazla-bozuk-kofte-cikti-966111.html"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b3838bd5e34a3eb684f0",
+      "title": "Ümit Özdağ’dan ekonomi ve süreç açıklamaları; Asgari ücret 52 bin TL olmalı",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWJCWHFQekRXU3NJWkJoby1vb0pWZHRDaWhLZDR4emU3eGloYkZEMm9VSHN6Y0RLOGNiWnRpVHdVbVA1RUpfSlZsYmxzU2dZbWM3SzEzOTg5MmFRM3J4NVREbXJaOV8xY3VMY0dGdVY4OUtYdTNFTFliU0hCYnJRb3lRMm1PU0dyejJtZjY5Y2FtNWpJdU5GMFJ3MzA2a0pZZkVXYlVVeHE?oc=5",
+      "published": "2026-12-10T15:10:00+03:00",
+      "source": "Haber Ekspres",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Haber Ekspres",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWJCWHFQekRXU3NJWkJoby1vb0pWZHRDaWhLZDR4emU3eGloYkZEMm9VSHN6Y0RLOGNiWnRpVHdVbVA1RUpfSlZsYmxzU2dZbWM3SzEzOTg5MmFRM3J4NVREbXJaOV8xY3VMY0dGdVY4OUtYdTNFTFliU0hCYnJRb3lRMm1PU0dyejJtZjY5Y2FtNWpJdU5GMFJ3MzA2a0pZZkVXYlVVeHE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "f1fb21a58b81bcf7c139",
+      "title": "Ümit Özdağ'dan İmamoğlu'nun yeni diplomasına ilişkin çıkış: \"Aksini düşünmek mümkün değil\"",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU0FMNUNHbXFQeGNpSEJJYk9INzJicy1YR3FWankySV8xNzZWbUpsYnNDdUhqUzRONUdTY3pCWTh3WWlqcEFsX3h3U0ZJbnozU0o2Ui01SlBQUFM1V1BKSVJEZmdIU1pjZkNwMHllLUNXM21jbTY0ckdqOU1YZVFab2J4RWktdnJMd24xWHVJSXBXU2s3MUM5Rnh4VTl1QUk4ODN2QmE5MDRSbDZUQmZVZVJQLWFCbFFNd1hNTTlJNA?oc=5",
+      "published": "2026-12-10T14:43:00+03:00",
+      "source": "ABC Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "ABC Haber",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQU0FMNUNHbXFQeGNpSEJJYk9INzJicy1YR3FWankySV8xNzZWbUpsYnNDdUhqUzRONUdTY3pCWTh3WWlqcEFsX3h3U0ZJbnozU0o2Ui01SlBQUFM1V1BKSVJEZmdIU1pjZkNwMHllLUNXM21jbTY0ckdqOU1YZVFab2J4RWktdnJMd24xWHVJSXBXU2s3MUM5Rnh4VTl1QUk4ODN2QmE5MDRSbDZUQmZVZVJQLWFCbFFNd1hNTTlJNA?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "9f8425819cbc8b8c1fac",
+      "title": "Özdağ’dan asgari ücret çıkışı: “52 bin TL olmalı”",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05bGxnaVNDVE1Pa0I5OVpqckxQNlJFNUstZTVNMEM0dlFrTkxtQkZHMDhKb2RnYk9yMEU4RU1rRFRua2ExMmlOMjNVYWdmVG8xSG5TR2FHSkRDMUYwYjFTZE5SMGdMclJsRElPZXg0MTNPSW5YaUUzenZaMk1rUQ?oc=5",
+      "published": "2026-12-10T14:43:00+03:00",
+      "source": "https://www.kirmizisaat.com/",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "https://www.kirmizisaat.com/",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE05bGxnaVNDVE1Pa0I5OVpqckxQNlJFNUstZTVNMEM0dlFrTkxtQkZHMDhKb2RnYk9yMEU4RU1rRFRua2ExMmlOMjNVYWdmVG8xSG5TR2FHSkRDMUYwYjFTZE5SMGdMclJsRElPZXg0MTNPSW5YaUUzenZaMk1rUQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "7cfd5b96294287e33a3b",
+      "title": "Özdağ: \"Asgari ücret yılda iki kez artmalı, 52 bin TL olmalı\"",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTmtVRTRQSnZDdEE5bnVyQ3BmaU1VQ3N6RWJ4VmpJeTdKY2hZVWVqemJvUnRwRzFJaFlkZ3AxOHFjUXlfVTF6TEtKOTk5dG9Ta1E4WFpwallqcmRuY2hBQmRrcWgtaXVnRHlpQl9wbjNUSFN4T1R5Y21yT1p6bkJHbHg0QWhGRWFMWVgwQUZNMXl3YloyM0VBR19EWGh0QQ?oc=5",
+      "published": "2026-12-10T14:38:24+03:00",
+      "source": "Söz Bursa",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Söz Bursa",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTmtVRTRQSnZDdEE5bnVyQ3BmaU1VQ3N6RWJ4VmpJeTdKY2hZVWVqemJvUnRwRzFJaFlkZ3AxOHFjUXlfVTF6TEtKOTk5dG9Ta1E4WFpwallqcmRuY2hBQmRrcWgtaXVnRHlpQl9wbjNUSFN4T1R5Y21yT1p6bkJHbHg0QWhGRWFMWVgwQUZNMXl3YloyM0VBR19EWGh0QQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "1fecba5ae6a4668b26a6",
+      "title": "Asgari ücrette en yüksek teklifi hangi parti verdi? Zirvede onlar var",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1ZrbVA5SkhaU042dEw3OEFwTEk4cDN0Y21wS014VUpCLUFVMjNmYTkzNGIzSy01U2FDbGx2dy1Ic2NuTEViTzZoRjB2ZjBwa20tU0VJMDVHS0l0dlZSM0p4N2RoaWlsQTc3U3pQd2Fvd3FvNXBwQlozQjRWejIxSGhpOFVmTzRIN2d6bFpROGdoc1N6U2taNHBhbWIxSlNBTVpxQlhRTG5oOFBsX2l1TDZB?oc=5",
+      "published": "2026-12-10T14:36:56+03:00",
+      "source": "Yeni Ankara",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Yeni Ankara",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQY1ZrbVA5SkhaU042dEw3OEFwTEk4cDN0Y21wS014VUpCLUFVMjNmYTkzNGIzSy01U2FDbGx2dy1Ic2NuTEViTzZoRjB2ZjBwa20tU0VJMDVHS0l0dlZSM0p4N2RoaWlsQTc3U3pQd2Fvd3FvNXBwQlozQjRWejIxSGhpOFVmTzRIN2d6bFpROGdoc1N6U2taNHBhbWIxSlNBTVpxQlhRTG5oOFBsX2l1TDZB?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b1e09e5670ac901e2f33",
+      "title": "Ümit Özdağ’dan asgari ücret çıkışı: İlk altı ay için 52 bin TL olmalı",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2hlMDhGemw3bG1rQ2NoZ2ZQY3V2SnBaRHItUWtGTzkteGNwYmgyYzNUTDRDSTUwdkxva3pJUC1zSWVMaFloRFdCRXU0SGMzaGkxWlhEZUJ3U25IeFFZRTVwd1B1VHBhR204LU9oeXhIaXdJbXNWQXA4TlNYRURRT2o3c3ZSRWVyRnJIaTM4ZE5FdWZUdF9J?oc=5",
+      "published": "2026-12-10T14:30:00+03:00",
+      "source": "Son Mühür Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Son Mühür Haber",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQT2hlMDhGemw3bG1rQ2NoZ2ZQY3V2SnBaRHItUWtGTzkteGNwYmgyYzNUTDRDSTUwdkxva3pJUC1zSWVMaFloRFdCRXU0SGMzaGkxWlhEZUJ3U25IeFFZRTVwd1B1VHBhR204LU9oeXhIaXdJbXNWQXA4TlNYRURRT2o3c3ZSRWVyRnJIaTM4ZE5FdWZUdF9J?oc=5"
+        },
+        {
+          "name": "724ege.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPR0psMjQwdUZ4eXYxNnlmLWFwcFo4RFpBZkJDU1hINTlfMEJ2c2l6RjlSVmd4RDAyZTE0bE5PVVhqYTFSLUFsRFBlNXV6dmw4cWZ1c0JtOVpkekRUa01vc2k3VmtaUWJQcUZJVXVrSFREY2tEaTJnc3FmY3djZmlMYmFoTmlIUHRmM1BZQVpmZWgybDNsTV90R1hzdDU?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "ade34c770d4121574b1d",
+      "title": "Asgari Ücret Ne kadar Olmalı? Ümit Özdağ 2027 Talebini Açıkladı",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUdIU09aQUpFcTdpLS1NWVRTVVRGVDZmemYyNzdLUGlXMDNYc2JKRXVocncxR183Z0Z3R3JydnZvT09aNUNCQzdpUXFqdVZscDhHbXJjMkRXbEZjeG9oNGNkR1dsRmdJYlN2dmh0TjI4WUFieDJJXy1ZWkJDcXVtaU82ZllUSjJiTDFJUi11YnFGRkFrOEE?oc=5",
+      "published": "2026-12-10T14:21:00+03:00",
+      "source": "Kocaeli TV",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Kocaeli TV",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVUdIU09aQUpFcTdpLS1NWVRTVVRGVDZmemYyNzdLUGlXMDNYc2JKRXVocncxR183Z0Z3R3JydnZvT09aNUNCQzdpUXFqdVZscDhHbXJjMkRXbEZjeG9oNGNkR1dsRmdJYlN2dmh0TjI4WUFieDJJXy1ZWkJDcXVtaU82ZllUSjJiTDFJUi11YnFGRkFrOEE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "48fa1443f69467b86bdd",
+      "title": "Millî Gazete’nin AK Parti, muhalefet ve “seçim çevreleri”nden edindiği bilgilere göre, genel seçimlerin 21 Kasım 2027 Pazar günü yapılması seçeneği ağırlık kazandı...Sandık tarihi netleşiyor",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNOFVPUUswQllEN1JLalpaOS1YRDY1YUVuWExtM0lpd3JNaVVpYlA0a3ZZbU1wY2VWMVZiZ0FIWXlpM3dwN1p0RUM0cHFVZlRyMHNWc3hEelZidlBaOTJFUTZtYmJRdnRLczk4dFJzZy1KekUyeXB0T1lkOUc5aVhiVms2ZFBRcTMza1dCV0p3empXZWdSTlNwbG9qUHo2VzdDLWhNOTJLdmVnR21TbWJxNjlDWE9sM3dmdlBUTE50V0lER2xVekdqbHNPYndMSHRmTlpoQWV3TU5QTm1PbjJqZEVkXzdQUVFRWVBEOHBYeTdZYVptMGtialdBeDM5Sm85Q2xEdVY4OGdmRE5Sdy1HYlYtRmYyd0ZVTjJ5TXFzSV9HY3NteFUxenRoS3hZVjlFWUxocEIwUDM?oc=5",
+      "published": "2026-12-10T14:20:00+03:00",
+      "source": "Milli Gazete",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Milli Gazete",
+          "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNOFVPUUswQllEN1JLalpaOS1YRDY1YUVuWExtM0lpd3JNaVVpYlA0a3ZZbU1wY2VWMVZiZ0FIWXlpM3dwN1p0RUM0cHFVZlRyMHNWc3hEelZidlBaOTJFUTZtYmJRdnRLczk4dFJzZy1KekUyeXB0T1lkOUc5aVhiVms2ZFBRcTMza1dCV0p3empXZWdSTlNwbG9qUHo2VzdDLWhNOTJLdmVnR21TbWJxNjlDWE9sM3dmdlBUTE50V0lER2xVekdqbHNPYndMSHRmTlpoQWV3TU5QTm1PbjJqZEVkXzdQUVFRWVBEOHBYeTdZYVptMGtialdBeDM5Sm85Q2xEdVY4OGdmRE5Sdy1HYlYtRmYyd0ZVTjJ5TXFzSV9HY3NteFUxenRoS3hZVjlFWUxocEIwUDM?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "1b3e01bcf0ec2d16e42f",
+      "title": "Ümit Özdağ, asgari ücret için 52 bin TL önerdi ve bütçeyi eleştirdi",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEc2ZFRDdGNCeHJJT253R2tUOFpwRkRVVkNJSW5Db1lqTldRQzRUOXppN0ItQlVwQkRJcjJnamRpa3FSUlJfMTdjMFFna3JuZHlqcTh0bEJuM2pTRTFYRlZiaGF3M05oTXl1V3dYdi1OanAwcmdpLURsSHJDa3hyTkRtMjZnRFZxY05ybXVwMjBIRFBQcjc3bg?oc=5",
+      "published": "2026-12-10T14:15:00+03:00",
+      "source": "Adıyamanlılar Net",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Adıyamanlılar Net",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQcEc2ZFRDdGNCeHJJT253R2tUOFpwRkRVVkNJSW5Db1lqTldRQzRUOXppN0ItQlVwQkRJcjJnamRpa3FSUlJfMTdjMFFna3JuZHlqcTh0bEJuM2pTRTFYRlZiaGF3M05oTXl1V3dYdi1OanAwcmdpLURsSHJDa3hyTkRtMjZnRFZxY05ybXVwMjBIRFBQcjc3bg?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "a63c24bc2108a5dc0b8c",
+      "title": "Kıbrıs Cumhuriyeti vatandaşlığı vaadiyle dolandırıcılık soruşturması: Ç.Y. tutuklandı",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnZqamJIeHNOb3M1N3V5OWRjTGl6R0JiOHJySklaQzdTLTVtWWZHWjVlZFI3TlZRUW5ldTNVUjNpb21QZ0JxZTNyRUpOTkZhd2JybGxxRl9BUU0tbEJHR3JiTDEzTXZycEoyM2dZR3R2QUlmRnJHTGxOamVYTktfaVBkVTQzWkJZOGpyejQ0MlJyVGRKLVV3MDQ4RHZBWTNEd2w3ODBIUm12Mm9k?oc=5",
+      "published": "2026-12-10T14:06:05+03:00",
+      "source": "Bugün Kıbrıs",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Bugün Kıbrıs",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSnZqamJIeHNOb3M1N3V5OWRjTGl6R0JiOHJySklaQzdTLTVtWWZHWjVlZFI3TlZRUW5ldTNVUjNpb21QZ0JxZTNyRUpOTkZhd2JybGxxRl9BUU0tbEJHR3JiTDEzTXZycEoyM2dZR3R2QUlmRnJHTGxOamVYTktfaVBkVTQzWkJZOGpyejQ0MlJyVGRKLVV3MDQ4RHZBWTNEd2w3ODBIUm12Mm9k?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "af4e3871b8bb5c7e65bd",
+      "title": "Sermet Nereli İskele Belediye Başkanlığı görevine başladı",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXpDQzlCT1ZMdTdvOTdwYjVPRkszNW01ZFVfVDJBOUdmYUZBSkFWcnVwSXRqNHk0WTNMNXhpS2tqMzZ6d085aFVLU3pnWmVEM09GZ3VnWXRiS3JMUlpVeDlkb3JLbnBxblVGV0NlNE8zSkQ2dmhsazhRMlV2cjVERHV5ZHZoSF94OXc?oc=5",
+      "published": "2026-12-10T14:06:05+03:00",
+      "source": "Bugün Kıbrıs",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Bugün Kıbrıs",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNXpDQzlCT1ZMdTdvOTdwYjVPRkszNW01ZFVfVDJBOUdmYUZBSkFWcnVwSXRqNHk0WTNMNXhpS2tqMzZ6d085aFVLU3pnWmVEM09GZ3VnWXRiS3JMUlpVeDlkb3JLbnBxblVGV0NlNE8zSkQ2dmhsazhRMlV2cjVERHV5ZHZoSF94OXc?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "4805f9729877824a2988",
+      "title": "Talip Atalay: YDP genel başkanlığına adaylığım kaçınılmaz",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3dreERIZ0UtX3ZEU1JvYjREb2kzSC1uWHgwVmhPY2hHSldPbUVOQlVLM2dPUFFMeDFBTWQyMXlXVFlueWNwU3BBcUQxeGpoclQzdDlCV2hZTkp6c0duWDFfNXJwTzdDUVJUNW5laWVleFFyVGJ3cFl2WUJUbkc1ZWhyVVFIN3RE?oc=5",
+      "published": "2026-12-10T14:06:05+03:00",
+      "source": "Bugün Kıbrıs",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Bugün Kıbrıs",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa3dreERIZ0UtX3ZEU1JvYjREb2kzSC1uWHgwVmhPY2hHSldPbUVOQlVLM2dPUFFMeDFBTWQyMXlXVFlueWNwU3BBcUQxeGpoclQzdDlCV2hZTkp6c0duWDFfNXJwTzdDUVJUNW5laWVleFFyVGJ3cFl2WUJUbkc1ZWhyVVFIN3RE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "56b1317b8d5a85d399e3",
+      "title": "İsrail'de kurulması beklenen yeni koalisyon hükümetinde kim kimdir?",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ2lubWZYRTlpalRQZ1gxSUsyd21xRFI5cmVjU1U1eXRTY0NPeDRlRXk4ZEZWczZkRzhqWldOZmtZdGxIYUJVN2xYQjZVVEQyNkZkQUNJemk4WE1ZQy1xSW11cUY4T216d3doaWZ4LUhnT3dlOGJscWVSaUZkMHl5Qmw5bU1KeGZpU2x5b0dLZWlnWGRDRTZ3eFoyWGJoT3h6QmVXWHBTNUhhc1lfR0HSAbMBQVVfeXFMUFAzZkpUMldjdzE3YVNNdVItbEo4R3R4VkpVWFdKdE5mZW1qNjhLWmNnc1RibU05ZWZjaWIwV2xKWnR3MElXYno1ekkwd0hKQlFMTWhDU0p2NVZDdXBEbEtET2wybFdBQ2tqRWg4YVNoMlZmWlNRWGlIaUlQWkZVVjBseHdpTlBvbGxSZ3h4c3A1VkIwcWg5ZjB4cmhDNzRlX3VORDYwbWtsazVrS0dLeTZpS2s?oc=5",
+      "published": "2026-12-10T14:02:37+03:00",
+      "source": "NTV Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "NTV Haber",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNQ2lubWZYRTlpalRQZ1gxSUsyd21xRFI5cmVjU1U1eXRTY0NPeDRlRXk4ZEZWczZkRzhqWldOZmtZdGxIYUJVN2xYQjZVVEQyNkZkQUNJemk4WE1ZQy1xSW11cUY4T216d3doaWZ4LUhnT3dlOGJscWVSaUZkMHl5Qmw5bU1KeGZpU2x5b0dLZWlnWGRDRTZ3eFoyWGJoT3h6QmVXWHBTNUhhc1lfR0HSAbMBQVVfeXFMUFAzZkpUMldjdzE3YVNNdVItbEo4R3R4VkpVWFdKdE5mZW1qNjhLWmNnc1RibU05ZWZjaWIwV2xKWnR3MElXYno1ekkwd0hKQlFMTWhDU0p2NVZDdXBEbEtET2wybFdBQ2tqRWg4YVNoMlZmWlNRWGlIaUlQWkZVVjBseHdpTlBvbGxSZ3h4c3A1VkIwcWg5ZjB4cmhDNzRlX3VORDYwbWtsazVrS0dLeTZpS2s?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "782556bc777bf43450b0",
+      "title": "Özdağ’dan asgari ücret için 52 bin TL talebi, Özgür Özel’e tebrik",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxzMnU5R0F4WDRhRXNhTmltX20tM2tNZ3lMMFllZGxReFBKUWVibU1nM19vdGtaWllDaDlXU3F2NWx5enBpa0tzSTFzQ0VHT3Q4Z085UVZPbTFkQUV2NWloUFlxZFBibDczRVNuWkJlQWR2UF9vSmE0Ym9VcGMxMm5hU2JCaEt3V2tJVDBWV2JXbjdHQkkzR0dwV040ekFqeGhCSw?oc=5",
+      "published": "2026-12-10T13:57:00+03:00",
+      "source": "Ege Postası",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Ege Postası",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORGxzMnU5R0F4WDRhRXNhTmltX20tM2tNZ3lMMFllZGxReFBKUWVibU1nM19vdGtaWllDaDlXU3F2NWx5enBpa0tzSTFzQ0VHT3Q4Z085UVZPbTFkQUV2NWloUFlxZFBibDczRVNuWkJlQWR2UF9vSmE0Ym9VcGMxMm5hU2JCaEt3V2tJVDBWV2JXbjdHQkkzR0dwV040ekFqeGhCSw?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "f46b81f02ca97366a888",
+      "title": "Ümit Özdağ'dan Bakırhan'a: \"Bu Ağız Terör Ağzıdır\"",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcE1aZUF1bEFkb25zWTk2SmpiaWV6Q2NIdms3eEZxUXNWOEstRVNXemdTMmtIdG1yckVCb1YtZjJYQmZSVm1YZ2Radm9HN2x3Z1c2eHl3QnFoaU9Ga3I0dXhvZjlKQktMQjZnVHZTZFhCd3E2ZlptZ1VJcWxrSl9jUGxpajJrMXdid0R6eU1n?oc=5",
+      "published": "2026-12-10T13:50:00+03:00",
+      "source": "Habererk.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Habererk.com",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcE1aZUF1bEFkb25zWTk2SmpiaWV6Q2NIdms3eEZxUXNWOEstRVNXemdTMmtIdG1yckVCb1YtZjJYQmZSVm1YZ2Radm9HN2x3Z1c2eHl3QnFoaU9Ga3I0dXhvZjlKQktMQjZnVHZTZFhCd3E2ZlptZ1VJcWxrSl9jUGxpajJrMXdid0R6eU1n?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "dd4539bb4ab03d834662",
+      "title": "İmamoğlu'na bir gol de Ümit Özdağ'dan geldi: Tartışmaya noktayı koydu, aksini düşünmek mümkün değil!",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWEtyUVVpdUpkeUVMMGJsSTUtRUlhdlBmX1RQWGwyX1g0ZHhrS1RlVkhJbzRRWTZjM3lDWVpOUFN2SkhrU0g1WGJCaFpMMDhsRlVhejliVkRCNTFmLTRkM1hWd1ViTWdnTXpEU1Q3a2l2VUN6Q3k4aXFsUTBUWWVnemJBSlpJMmt5aldIOEJER0NRblV6ZHNGT2o4VXloZzd6M0hILXMyckl0MUZjMzlCSTVhWW1ZWU8wUWtnSNIBvAFBVV95cUxQWEtyUVVpdUpkeUVMMGJsSTUtRUlhdlBmX1RQWGwyX1g0ZHhrS1RlVkhJbzRRWTZjM3lDWVpOUFN2SkhrU0g1WGJCaFpMMDhsRlVhejliVkRCNTFmLTRkM1hWd1ViTWdnTXpEU1Q3a2l2VUN6Q3k4aXFsUTBUWWVnemJBSlpJMmt5aldIOEJER0NRblV6ZHNGT2o4VXloZzd6M0hILXMyckl0MUZjMzlCSTVhWW1ZWU8wUWtnSA?oc=5",
+      "published": "2026-12-10T13:48:00+03:00",
+      "source": "SuperHaber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "SuperHaber",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWEtyUVVpdUpkeUVMMGJsSTUtRUlhdlBmX1RQWGwyX1g0ZHhrS1RlVkhJbzRRWTZjM3lDWVpOUFN2SkhrU0g1WGJCaFpMMDhsRlVhejliVkRCNTFmLTRkM1hWd1ViTWdnTXpEU1Q3a2l2VUN6Q3k4aXFsUTBUWWVnemJBSlpJMmt5aldIOEJER0NRblV6ZHNGT2o4VXloZzd6M0hILXMyckl0MUZjMzlCSTVhWW1ZWU8wUWtnSNIBvAFBVV95cUxQWEtyUVVpdUpkeUVMMGJsSTUtRUlhdlBmX1RQWGwyX1g0ZHhrS1RlVkhJbzRRWTZjM3lDWVpOUFN2SkhrU0g1WGJCaFpMMDhsRlVhejliVkRCNTFmLTRkM1hWd1ViTWdnTXpEU1Q3a2l2VUN6Q3k4aXFsUTBUWWVnemJBSlpJMmt5aldIOEJER0NRblV6ZHNGT2o4VXloZzd6M0hILXMyckl0MUZjMzlCSTVhWW1ZWU8wUWtnSA?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "1c56d85579f935535807",
+      "title": "AKP'ye geçeceği iddia ediliyordu: Bakırköy Belediye Başkanı Ayşegül Ovalıoğlu'ndan açıklama",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcjdjM0hGbjkwMWh6dGlLNkVwVDNKX0FYWVFVbUMyMy1YYVc0eVBMazM1elYtWFhJaFJleFVYdDczbGpINE4ybjVEemlSX0lodjNXYXFOcnNST0IwZVpuTGR1c0RqaGRUVVR0ZU03YndFamlaYThRcU1NbG53VjZNbzd0cVktcXFENThEb0tLX2RFTi1nT1NWb3ZaaDdueUc0TXVCbHBHangwNXJvZVplbDllVFlvaFE?oc=5",
+      "published": "2026-12-10T13:45:55+03:00",
+      "source": "Velev",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Velev",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcjdjM0hGbjkwMWh6dGlLNkVwVDNKX0FYWVFVbUMyMy1YYVc0eVBMazM1elYtWFhJaFJleFVYdDczbGpINE4ybjVEemlSX0lodjNXYXFOcnNST0IwZVpuTGR1c0RqaGRUVVR0ZU03YndFamlaYThRcU1NbG53VjZNbzd0cVktcXFENThEb0tLX2RFTi1nT1NWb3ZaaDdueUc0TXVCbHBHangwNXJvZVplbDllVFlvaFE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "d368ce9a35a50187cc1f",
+      "title": "Zafer Partisi 2027 yılı asgari ücret teklifini açıkladı! Ümit Özdağ’dan yılda iki zam önerisi",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN2w3Y0FZenRXdVRJX2xoZWZXRllpSVRyYWJoOWQ0RjBLaFhOcEZyTVBkb0xuZDFrV0xRUElRbnk0clFLYk5NTWF4NEU5SVh5SVEzUkVKV1pZMXFMdUpqOW1KTDFObGxJQU1GcV9FRzdvZ0xFZU1KWGxUQzBWMnRLVlZ6VHVIQ0w4Y2F4bkF6TDdoWEV0OGFnTFdjOUt2M21iU2ppYVVBZlltMnljbnNTRWY1UGpRSkpRWm5Z?oc=5",
+      "published": "2026-12-10T13:44:49+03:00",
+      "source": "Yeni Ankara",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Yeni Ankara",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN2w3Y0FZenRXdVRJX2xoZWZXRllpSVRyYWJoOWQ0RjBLaFhOcEZyTVBkb0xuZDFrV0xRUElRbnk0clFLYk5NTWF4NEU5SVh5SVEzUkVKV1pZMXFMdUpqOW1KTDFObGxJQU1GcV9FRzdvZ0xFZU1KWGxUQzBWMnRLVlZ6VHVIQ0w4Y2F4bkF6TDdoWEV0OGFnTFdjOUt2M21iU2ppYVVBZlltMnljbnNTRWY1UGpRSkpRWm5Z?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "2a0b2942bd7481f4952e",
+      "title": "Erdoğan’dan 10 Aralık mesajı: “Artan ırkçı saldırılar insanlığı bekleyen tehlikeyi gösteriyor”",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZEdzNUVvRk1RNlZ6TGlsT0IwR09WREZELTZ3a0NWa2Y5b0VKTzBzTG0yMG1YU1Z0R3VzYXppaXNNTHJTTUZjSGJ5d0ZRRDRmTjZ1cndHV2NSeHBQRHpuYnBtMDA4UmpBLThRTkpUS3h4ZHQ5TlNoMTJlQnVRejBrdFNmdlhOYnBuUnVvQVcxdzFsdW5fdDFudFYzM1JVNUFORnEtSHdKX3ZOMWhwS2Q2RVRTTmNwZDMya2JrZWlsTGwxUQ?oc=5",
+      "published": "2026-12-10T13:28:46+03:00",
+      "source": "Ajans News",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Ajans News",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPZEdzNUVvRk1RNlZ6TGlsT0IwR09WREZELTZ3a0NWa2Y5b0VKTzBzTG0yMG1YU1Z0R3VzYXppaXNNTHJTTUZjSGJ5d0ZRRDRmTjZ1cndHV2NSeHBQRHpuYnBtMDA4UmpBLThRTkpUS3h4ZHQ5TlNoMTJlQnVRejBrdFNmdlhOYnBuUnVvQVcxdzFsdW5fdDFudFYzM1JVNUFORnEtSHdKX3ZOMWhwS2Q2RVRTTmNwZDMya2JrZWlsTGwxUQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "fed83514e96c1177c3fc",
+      "title": "Kültür ve Turizm Bakanlığı’nın 2026 özel ödülleri dört kuruma verilecek",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWlqV1VHQWpTY0F0N1NtZ0ZYYklDVnZKUXZuVDh5REtrQWcwYkhzVTd6c3ZxOVRwLWNQRmRiZmVab05xRUZfdnotSFRzQ015ZDQyRmlySlg5RzNoOTljWDdUa2dsWmZYYnNQQWhaT2VnVXNxUEhkZ2xuYm1PVHhZbzhsTmF5TUN0SjVIclRzMzJxUEZSUlA0MnFHRFN3TDk5T2pHdWhRejk3RjhxcndyRHBnNUhnLTg?oc=5",
+      "published": "2026-12-10T13:07:46+03:00",
+      "source": "dikGAZETE.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "dikGAZETE.com",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLWlqV1VHQWpTY0F0N1NtZ0ZYYklDVnZKUXZuVDh5REtrQWcwYkhzVTd6c3ZxOVRwLWNQRmRiZmVab05xRUZfdnotSFRzQ015ZDQyRmlySlg5RzNoOTljWDdUa2dsWmZYYnNQQWhaT2VnVXNxUEhkZ2xuYm1PVHhZbzhsTmF5TUN0SjVIclRzMzJxUEZSUlA0MnFHRFN3TDk5T2pHdWhRejk3RjhxcndyRHBnNUhnLTg?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "cb619334c216425cc067",
+      "title": "Ümit Özdağ’dan 2027 asgari ücret açıklaması! 52 bin TL olmalı, yılda iki kez zam yapılmalı",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeW9XWDRrNGZQQ1VHcGNlSkZLRDVoLThEaVgtMGRBa096UkpZM1dhaUNnQ2VmV0dCenVvdkhrdmktQ3QyWFNRZXAyNGhseGdoS240cVpOZTR0NXd5UGJnM1Y1eVBIN1Rhd2JmUTBrUWdrb0lNUkdMN21wS2FsTUZuT1VsY2d4Q3hVcDJyaGQ3YXNrSzBEd09Yb3pZa2QxZEJQc0R1WDh1bE5rdDVFSlE?oc=5",
+      "published": "2026-12-10T12:48:59+03:00",
+      "source": "Haberton",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Haberton",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPeW9XWDRrNGZQQ1VHcGNlSkZLRDVoLThEaVgtMGRBa096UkpZM1dhaUNnQ2VmV0dCenVvdkhrdmktQ3QyWFNRZXAyNGhseGdoS240cVpOZTR0NXd5UGJnM1Y1eVBIN1Rhd2JmUTBrUWdrb0lNUkdMN21wS2FsTUZuT1VsY2d4Q3hVcDJyaGQ3YXNrSzBEd09Yb3pZa2QxZEJQc0R1WDh1bE5rdDVFSlE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "b58dc5ab67b0646ad990",
+      "title": "Kadın ve genç istihdamına 220,5 milyar liralık bütçe",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlJLZml4eVlwUzUtZEZtYVpUOTVSaThaWEE2RnNjM1Mxcy1FcHJRZlByb0RaOHE1ODQwellaNl9iSVNnTjZocGdPeWk2TF8zd2NOVHhySUJNV3VDclozRHZzeXc0VFp5OHBqdUNnNjYtemdOVlVlLXdKRU40cHItU0JkV0xkaWphUDByVlRrQlRGN3ZJaGtmNEh4MlJPMi1JaHfSAaQBQVVfeXFMTjc4UjNiTjVab05qcXA3WEJCOFA5dnRmWGpydUc5azNWTmdqd3JCS0ZqekhKaXY3UU5qLVRyZ2Ztby1aS3MwVGZpRkJXMS1xV180OWdaTHA5NVg5OHdPb2pPVXNEZHhscktZSzdjUEJ6TlgxMlQ5RURpcFJRY0RncDI2MEJUUU9Qd0RzWWpidmVsWFduSFJEX0RpaWg1UDZEa1hxV1A?oc=5",
+      "published": "2026-12-10T12:13:00+03:00",
+      "source": "Haber7",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Haber7",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRlJLZml4eVlwUzUtZEZtYVpUOTVSaThaWEE2RnNjM1Mxcy1FcHJRZlByb0RaOHE1ODQwellaNl9iSVNnTjZocGdPeWk2TF8zd2NOVHhySUJNV3VDclozRHZzeXc0VFp5OHBqdUNnNjYtemdOVlVlLXdKRU40cHItU0JkV0xkaWphUDByVlRrQlRGN3ZJaGtmNEh4MlJPMi1JaHfSAaQBQVVfeXFMTjc4UjNiTjVab05qcXA3WEJCOFA5dnRmWGpydUc5azNWTmdqd3JCS0ZqekhKaXY3UU5qLVRyZ2Ztby1aS3MwVGZpRkJXMS1xV180OWdaTHA5NVg5OHdPb2pPVXNEZHhscktZSzdjUEJ6TlgxMlQ5RURpcFJRY0RncDI2MEJUUU9Qd0RzWWpidmVsWFduSFJEX0RpaWg1UDZEa1hxV1A?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "f79019e3d88b0fcf0969",
+      "title": "Cumhurbaşkanı Erdoğan’a Alevi-Bektaşi Ansiklopedisi sunuldu: Esma Ersin çalışmaları anlattı",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3ctVzdsTVl1RzFyTEc5ZVdoaFpUX1JBM0FFYzVCbzgySTI1eDI0QnU4bWNobGJnYjJCZG00NjhmX0FNd1ltaWEyNy0tVVlrV24yZXRzMWI1Mnl4dXpJMjNJSXVJQVRmZ24wTDY4VExyRmdXVFhwdUVoYllLRnpBZGlkRjExdHpWY1NfQ0VvQ2Zsb0ZWTEtDYUkxYkRKaWlKYi1Nek9XV29kUEZBRWhRZmZKcHllazUtblFUdlFzRGhScTVhSWQwWXhn?oc=5",
+      "published": "2026-12-10T11:49:18+03:00",
+      "source": "Yeni Şafak",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Yeni Şafak",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX3ctVzdsTVl1RzFyTEc5ZVdoaFpUX1JBM0FFYzVCbzgySTI1eDI0QnU4bWNobGJnYjJCZG00NjhmX0FNd1ltaWEyNy0tVVlrV24yZXRzMWI1Mnl4dXpJMjNJSXVJQVRmZ24wTDY4VExyRmdXVFhwdUVoYllLRnpBZGlkRjExdHpWY1NfQ0VvQ2Zsb0ZWTEtDYUkxYkRKaWlKYi1Nek9XV29kUEZBRWhRZmZKcHllazUtblFUdlFzRGhScTVhSWQwWXhn?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "df33c82d9ecf0c922af1",
+      "title": "Zafer Partisi Genel Başkanı Ümit Özdağ: 'Asgari ücret 52 bin TL olmalıdır'",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYzhEUS1YQmhPZW5kZjdaSWl2Sm1pOFpBQlg1M1JyWVZTcVRGcDFDV1FvYm5QMkh2WXhCT3BuMjg0NUo1ZXV5MGZ4N2QwRGMzV2NteXFOZ1AtR3JiZDVVbERWM3puS2ZndEk0TndLT3NoYUhfdUsxcHRhWGE1cmdVNTZnLXEtcjBfMzB5U0hxdDljZU9BUTdTSmdBS1RBZnAwRTlISw?oc=5",
+      "published": "2026-12-10T11:40:40+03:00",
+      "source": "Avrupa Gazete",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Avrupa Gazete",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYzhEUS1YQmhPZW5kZjdaSWl2Sm1pOFpBQlg1M1JyWVZTcVRGcDFDV1FvYm5QMkh2WXhCT3BuMjg0NUo1ZXV5MGZ4N2QwRGMzV2NteXFOZ1AtR3JiZDVVbERWM3puS2ZndEk0TndLT3NoYUhfdUsxcHRhWGE1cmdVNTZnLXEtcjBfMzB5U0hxdDljZU9BUTdTSmdBS1RBZnAwRTlISw?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "7ae12ae93031b102736f",
+      "title": "Zafer Partisi lider Özdağ'dan asgari ücret değerlendirmesi: 52 bin TL olmalı",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXFkbGJ0T25RR05IQWFBMXpGRGlobTFydUlnUkZwWjZaSTVvMU1Oa1ZXVjFuTnU1M3ZOcjl2TnpLU0V5Rm9ranN5ZVRKX085M3FqRzFBRktGalhUdkgwQjczazZnbEVzMDBHaFozdlNoSERFdzhnM3BfQTBtZXhtbDVfQTJtbi1ENmp4bDhBUTRVQkZGel9TR3l3RUdHc1RVdmNHZWx0eVB0SW5ZM1pwY2dMUFkyTkd5OE9vQzBn?oc=5",
+      "published": "2026-12-10T11:36:18+03:00",
+      "source": "Ortadoğu Gazetesi",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Ortadoğu Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXFkbGJ0T25RR05IQWFBMXpGRGlobTFydUlnUkZwWjZaSTVvMU1Oa1ZXVjFuTnU1M3ZOcjl2TnpLU0V5Rm9ranN5ZVRKX085M3FqRzFBRktGalhUdkgwQjczazZnbEVzMDBHaFozdlNoSERFdzhnM3BfQTBtZXhtbDVfQTJtbi1ENmp4bDhBUTRVQkZGel9TR3l3RUdHc1RVdmNHZWx0eVB0SW5ZM1pwY2dMUFkyTkd5OE9vQzBn?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "145f9772fe35d7f1f72b",
+      "title": "Özdağ: Asgari ücret 52 bin TL olmalıdır",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcFZJckotNkJfNE14MW1kWG1jQjh1MDhyMTV5cDJVYzM0b1lPWnJ5Rk84UjlPMHB5ZHdLb2h4eV80WkNabTEwQkdjdFhDMjU4MThMRGJ3VHVSa2MtMWFOTVVzSVpXeTRTb3BfYnJXYnhid3FJOTlwVThzWURGMFJ2aml1b0FwSEoyQ0cw?oc=5",
+      "published": "2026-12-10T11:24:33+03:00",
+      "source": "Haber Rize",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Haber Rize",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcFZJckotNkJfNE14MW1kWG1jQjh1MDhyMTV5cDJVYzM0b1lPWnJ5Rk84UjlPMHB5ZHdLb2h4eV80WkNabTEwQkdjdFhDMjU4MThMRGJ3VHVSa2MtMWFOTVVzSVpXeTRTb3BfYnJXYnhid3FJOTlwVThzWURGMFJ2aml1b0FwSEoyQ0cw?oc=5"
+        },
+        {
+          "name": "Afyon Star Haber",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVjd6WFdzbzNMU0YySURPVlFSZDRwVVEwQUgxN2lGanhnUUpaelZLc0tTbnpOWmp4bF9JelBWTGFLZ0xjcUIxNUJIQzkzaFVWYmlZS0hiczIxd2hPYzExTXF5aFdPQ25qVFRfMGFncTgyRjZBczRvWTZhelFfQXJCM2FTdw?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "fc0c050efcf248f85856",
+      "title": "Ali Apar Cinayetinde 5 Günlük Bekleyiş: Zafer Partisi’nden Bilgi Kirliliği Uyarısı",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSlF2N21yLTBrZ1pPSHM1NFBKaC1hTzBHeV9jU0gwVGNqWllsUFRVRlM4WDBrblJZQ1pnQm9DcE55OFR0bmZlTEtjNER4YW41a1ZZaFdFSThFNnhKUHNVUTFNRUZwRXQ4SDAxOEhmZWV2Z1FZMDhPN0FycWR3SnVZRVk0dDlnMElFVTM2a3ltdjRFMW96TEZmWmFheWtZd1FRLWJPZ3pCcnFPRm85ZlJCUWp1YUxqZTVGSmVYNnpXOTVoOFkwQ0xxUEY0UDA?oc=5",
+      "published": "2026-12-10T11:10:37+03:00",
+      "source": "Haber Rize",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Haber Rize",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSlF2N21yLTBrZ1pPSHM1NFBKaC1hTzBHeV9jU0gwVGNqWllsUFRVRlM4WDBrblJZQ1pnQm9DcE55OFR0bmZlTEtjNER4YW41a1ZZaFdFSThFNnhKUHNVUTFNRUZwRXQ4SDAxOEhmZWV2Z1FZMDhPN0FycWR3SnVZRVk0dDlnMElFVTM2a3ltdjRFMW96TEZmWmFheWtZd1FRLWJPZ3pCcnFPRm85ZlJCUWp1YUxqZTVGSmVYNnpXOTVoOFkwQ0xxUEY0UDA?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "71de561e1fc5cbdcc976",
+      "title": "Zafer Partisi Genel Başkanı Ümit Özdağ açıklama yapıyor – Canlı Yayın",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc3hWbzlaUy01TXJ4cHd1M3pWeEtSRVdfTGUyX2ZZelVNRExwVXpmakU0cm1LM3lESkV0S1J4ODRJNmJleWxsMGtDdTJ0aDIzUXVWSFM2NjczU1JXblZuY1NZaE5ISVd3TV81dlRHbGc2cVJwbExRZUJYT1FpcEdFQVl2SnBxZnd5Uzhxb3dTYllNemQxMGc?oc=5",
+      "published": "2026-12-10T11:05:13+03:00",
+      "source": "Ajans04",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Ajans04",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPc3hWbzlaUy01TXJ4cHd1M3pWeEtSRVdfTGUyX2ZZelVNRExwVXpmakU0cm1LM3lESkV0S1J4ODRJNmJleWxsMGtDdTJ0aDIzUXVWSFM2NjczU1JXblZuY1NZaE5ISVd3TV81dlRHbGc2cVJwbExRZUJYT1FpcEdFQVl2SnBxZnd5Uzhxb3dTYllNemQxMGc?oc=5"
+        },
+        {
+          "name": "Ajans04",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9HYW5JaWI5d3Y3RjBpcHBSZE1CUjh3V2lfLXpZc3JHbElCb1VVejgydGctSFFId01Ja1BHbllvNWtlaU5UX2xqMlhuMkdjMm5uRUpsNXd2ZUcwdktWbHhV?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "1e7ca5d7cc43c28b6246",
+      "title": "İsrail’de bugün güven oylaması, Netanyahu’nun başbakanlığı sona erebilir",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDVuSHJkN1F3VTNkTXVrZFc1T1VwMmJwMEdTMW1HN00xcWphZUV6QTZHWFF6V3dwNHpORGh2QmtJbkthZ0VVd0UxeFNSMDZPWmd0bXB3N2tDWS05WG9NT19FWDdxTWl2ZHo0S3FvdkVlOTA0eGJ3SklPUVBnOFVUT01xZDRtMTV3T1lLSGcwckJydGxmMFpOZjRR?oc=5",
+      "published": "2026-12-10T10:55:24+03:00",
+      "source": "Bugün Kıbrıs",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Bugün Kıbrıs",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDVuSHJkN1F3VTNkTXVrZFc1T1VwMmJwMEdTMW1HN00xcWphZUV6QTZHWFF6V3dwNHpORGh2QmtJbkthZ0VVd0UxeFNSMDZPWmd0bXB3N2tDWS05WG9NT19FWDdxTWl2ZHo0S3FvdkVlOTA0eGJ3SklPUVBnOFVUT01xZDRtMTV3T1lLSGcwckJydGxmMFpOZjRR?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "c2e26f96b27cae7257dd",
+      "title": "Almanya'nın doğusunda ilk kez yönetime gelen aşırı sağcı AfD neleri değiştirebilir?",
+      "url": "https://www.bbc.com/turkce/articles/cwx2e65yevlno?at_medium=RSS&at_campaign=rss",
+      "published": "2026-12-10T10:50:04+03:00",
+      "source": "BBC Türkçe",
+      "summary": "Almanya'da İkinci Dünya Savaşı'ndan bu yana ilk kez aşırı sağcı bir parti, bir eyaletin yönetimini üstlendi. Saksonya-Anhalt'ta iktidara gelen Almanya için Alternatif (AfD) partisi, kamu yayıncılığından göç ve eğitim politikalarına kadar birçok alanda değişiklik yapmayı planlıyor. Peki eyalet yönetiminin yetkileri, partinin bu hedeflerini hayata geçirmesine ne ölçüde olanak tanıyor?",
+      "summaryLimited": false,
+      "image": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/3783/live/f2a02470-f46d-11f1-a84a-317f12e8f123.jpg",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "BBC Türkçe",
+          "url": "https://www.bbc.com/turkce/articles/cwx2e65yevlno?at_medium=RSS&at_campaign=rss"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "681edf81515389868adf",
+      "title": "Eski TBMM Başkanvekili Bekir Bozdağ vefat etti",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNakJhQmNsSkNwMndfMDRXaXV1dEJXQzg4QnZzNk9FMnNfaGdqeTJlNzItQ3ZkQjNEazB6UTBDOWd3dVhuaUJPU3dPS3J0Q21LcnJGOW5LNEc3TXNucnF5MDlKNzZRcjYxVFpySk9TR191Z1F0c0lnWWl4OWpoY0trOFBZZWplYTF3SDR3?oc=5",
+      "published": "2026-12-10T10:49:45+03:00",
+      "source": "Anka Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Anka Haber",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNakJhQmNsSkNwMndfMDRXaXV1dEJXQzg4QnZzNk9FMnNfaGdqeTJlNzItQ3ZkQjNEazB6UTBDOWd3dVhuaUJPU3dPS3J0Q21LcnJGOW5LNEc3TXNucnF5MDlKNzZRcjYxVFpySk9TR191Z1F0c0lnWWl4OWpoY0trOFBZZWplYTF3SDR3?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "f6cae4d3a6a78737a62c",
+      "title": "Son genel seçim anketi: AK Parti 6,61 puan oy kaybetti, 5 parti barajı aştı",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWppS1pZcUgxdm1fa3RHbkNsenpucXN5NjE2NHloTzFqZkxubzhNcVl2aElaOU11NVgxSjl3dWl1ajFsQ3RuRkVFN1VGaHFIRkpyS3M1ZVJzTnpBTW1vMTBGcko3QW9qQ3B6djZWMnJRWFVtSy1BWlphM0tuMFlxaHNnbWJlTTgtRXhUMDFCX2lPd1huTzhQVElhVE5FNlVrMW5UYmVybGMyWEJRRkxOLVlvT3R5djlPNFE?oc=5",
+      "published": "2026-12-10T10:27:10+03:00",
+      "source": "Gazete Pencere",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Gazete Pencere",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeWppS1pZcUgxdm1fa3RHbkNsenpucXN5NjE2NHloTzFqZkxubzhNcVl2aElaOU11NVgxSjl3dWl1ajFsQ3RuRkVFN1VGaHFIRkpyS3M1ZVJzTnpBTW1vMTBGcko3QW9qQ3B6djZWMnJRWFVtSy1BWlphM0tuMFlxaHNnbWJlTTgtRXhUMDFCX2lPd1huTzhQVElhVE5FNlVrMW5UYmVybGMyWEJRRkxOLVlvT3R5djlPNFE?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "878b7a4d9ccb52bc1449",
+      "title": "Zafer Partisi Ürgüp Teşkilatından Sokak Hayvanlarına Mama Desteği",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakVDMGRmZWJIWC1KREpnd3d3T3Y2UEhHN2NiQ2k4bG5UZWFhV0cteFJmaHZWS0syOHVpWWNNdDQ2dmF5TmprN1YxZUFhMm9jUlk0ZG5VaE1nUmJVMVdzcjhWMzU0QzNqeEpQSHdLWU1kNXF6dkRnTExCTGZYZ25NWjJ5b09qUUJvSDhLdWd0NGZuSzFwRFlRcXo1Q2I0ZWMzTndZdk5Tc9IBrAFBVV95cUxQM3NPOC1WX095enZwcDdFMS10Q1dTSG9fZTlEelhlM2VPVjc1RHhrOHdib2xZSlFLN0xNaThmMW9NbUR5aVhFaHVIYXA1VnVaaGk4WmdsUW4yRjJrZkcwTWlZLVp5SFhiUHRjM0hyaTBNdkpDUnkyYVdHck1BNGdTNERGTEUxUHh6VElISzhELW9Ia0ZMbXBRREt5bzlFaExxY2ZXWjhiSEhpUkVX?oc=5",
+      "published": "2026-12-10T09:57:00+03:00",
+      "source": "Cesur ve Tarafsız Haber",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Cesur ve Tarafsız Haber",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNakVDMGRmZWJIWC1KREpnd3d3T3Y2UEhHN2NiQ2k4bG5UZWFhV0cteFJmaHZWS0syOHVpWWNNdDQ2dmF5TmprN1YxZUFhMm9jUlk0ZG5VaE1nUmJVMVdzcjhWMzU0QzNqeEpQSHdLWU1kNXF6dkRnTExCTGZYZ25NWjJ5b09qUUJvSDhLdWd0NGZuSzFwRFlRcXo1Q2I0ZWMzTndZdk5Tc9IBrAFBVV95cUxQM3NPOC1WX095enZwcDdFMS10Q1dTSG9fZTlEelhlM2VPVjc1RHhrOHdib2xZSlFLN0xNaThmMW9NbUR5aVhFaHVIYXA1VnVaaGk4WmdsUW4yRjJrZkcwTWlZLVp5SFhiUHRjM0hyaTBNdkpDUnkyYVdHck1BNGdTNERGTEUxUHh6VElISzhELW9Ia0ZMbXBRREt5bzlFaExxY2ZXWjhiSEhpUkVX?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "239822406be1ff8eaff3",
+      "title": "Küresel piyasalar ABD enflasyon verisine kilitlendi",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGU2aU9SYnNrWXZrMTlieEJkZHRrZl9VVHFMb2RoWGh1Q2UtT0N6emcxUnBERDZjUFIzY1BuUkE2RTB3eUQ1OHlmRzRINDU3TnNjMHZ0N01QQmdpTGk0dFdiNW9oNmhPMmZqcUlqUmNSRDZwRVhpMTE1U21GZFQtLWpJTDVOUlpqSGx6aldoZXM?oc=5",
+      "published": "2026-12-10T09:17:38+03:00",
+      "source": "Ekonomi Dünya",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Ekonomi Dünya",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOaGU2aU9SYnNrWXZrMTlieEJkZHRrZl9VVHFMb2RoWGh1Q2UtT0N6emcxUnBERDZjUFIzY1BuUkE2RTB3eUQ1OHlmRzRINDU3TnNjMHZ0N01QQmdpTGk0dFdiNW9oNmhPMmZqcUlqUmNSRDZwRVhpMTE1U21GZFQtLWpJTDVOUlpqSGx6aldoZXM?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "3e70ca1635bbc9a31f51",
+      "title": "Küresel piyasalar ABD'de açıklanacak enflasyon verisine odaklandı",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTBsc3oydmpZVW1BYUhFLUlZalJmdFREanBONmxNcVVYZ0M0WUNqSHdTT1VMRmxGbDFRUElSRzktNUNTbUZ3alkwejY3OVdsYW9UUHJMQlJSRWNyajNQM2FTa3ZDVmNnbDdncXd6bHg0TkVodUR4M1pLVjBqRUtPckpoT2FSalV1eUwxQnNQQlJhLUQzMzZ3bVlqbE42a1pTY1FiNWU1Y1o?oc=5",
+      "published": "2026-12-10T09:15:59+03:00",
+      "source": "Anadolu Ajansı",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUTBsc3oydmpZVW1BYUhFLUlZalJmdFREanBONmxNcVVYZ0M0WUNqSHdTT1VMRmxGbDFRUElSRzktNUNTbUZ3alkwejY3OVdsYW9UUHJMQlJSRWNyajNQM2FTa3ZDVmNnbDdncXd6bHg0TkVodUR4M1pLVjBqRUtPckpoT2FSalV1eUwxQnNQQlJhLUQzMzZ3bVlqbE42a1pTY1FiNWU1Y1o?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "d6c7739c7749b3c4c8dc",
+      "title": "Zafer Partisi Hatay’da kongreye gidiyor",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zLWVxOEFlSzE3bmNJNzNGckFacWZ0TkJKMzlzbnlyRFlaQlJTTVZfbE1kU2dtY2RBMThobUlOeDdIU1VwdVJmbXo1eHJDN3J5ZU5Xc0tfc1dtT29Oc3p1OU9fNTN3SEdwR0tiQmN5QjZYY21iYXfSAX5BVV95cUxPX1pQSkZZX0U3bW1lOVlKb3JJWVVJLWxRUmVfNTdXdGpvUmZIeU53ejI1SFo4d3JJdWNLMElzb3NnRlc5WDFSaHBGMHpZaHNQdWE4NTI5Q1pkUF84YmdJWDhUanBXTExtcmVmQ2MxWWNKVDQzZW9YU3AzQk0zUWc?oc=5",
+      "published": "2026-12-10T08:30:13+03:00",
+      "source": "Antakya Gazetesi",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Antakya Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5zLWVxOEFlSzE3bmNJNzNGckFacWZ0TkJKMzlzbnlyRFlaQlJTTVZfbE1kU2dtY2RBMThobUlOeDdIU1VwdVJmbXo1eHJDN3J5ZU5Xc0tfc1dtT29Oc3p1OU9fNTN3SEdwR0tiQmN5QjZYY21iYXfSAX5BVV95cUxPX1pQSkZZX0U3bW1lOVlKb3JJWVVJLWxRUmVfNTdXdGpvUmZIeU53ejI1SFo4d3JJdWNLMElzb3NnRlc5WDFSaHBGMHpZaHNQdWE4NTI5Q1pkUF84YmdJWDhUanBXTExtcmVmQ2MxWWNKVDQzZW9YU3AzQk0zUWc?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "f8592037df3fd1d8fb12",
+      "title": "İl Başkanı Özhan’dan Regaip Kandili mesajı, ‘Dayanışmayı güçlendirelim’",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc2pzTGxJV2V2V1ppd1ByUkxCMFFYd01GSE5aX25EVG02QlEzYmIwcFdRLUpTbUc0aDF4RkpCQ0lUWkRUUWJ4MmEwMFF1eUxybzlGamxrUkhsOU05RmY1MWR5WklHY3g0TE9DYnFLWFoyLUh5SUtUWW1KckNGV1B4YktKR0VSNjBLYmI3cWFQNTliWkNLeVZlaFRPU0o?oc=5",
+      "published": "2026-12-10T08:19:00+03:00",
+      "source": "724ege.com",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "724ege.com",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQc2pzTGxJV2V2V1ppd1ByUkxCMFFYd01GSE5aX25EVG02QlEzYmIwcFdRLUpTbUc0aDF4RkpCQ0lUWkRUUWJ4MmEwMFF1eUxybzlGamxrUkhsOU05RmY1MWR5WklHY3g0TE9DYnFLWFoyLUh5SUtUWW1KckNGV1B4YktKR0VSNjBLYmI3cWFQNTliWkNLeVZlaFRPU0o?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "cb8bbb854661a786e433",
+      "title": "Güneydeki elektrik kesintileri bugün Meclis’te olağanüstü oturumda",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaENlU3hTQVRTYkRYcUZFVnl2ZjdFX3E2ajdsRm9kMEt1dk1kZXBJVVRQc2ZBbVNWRFFHNllGNUdhYlo4SUllMEkzYk1jUjhpWWM2eEt0QTk2MkRNQy00VmtHTnRQYW5CM2dCMjVFUUl5azhLRktaSURpb0tncFhOQmdGcUtRV1lieC1MRVhfbl9DMmVF?oc=5",
+      "published": "2026-12-10T08:00:23+03:00",
+      "source": "Bugün Kıbrıs",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Bugün Kıbrıs",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaENlU3hTQVRTYkRYcUZFVnl2ZjdFX3E2ajdsRm9kMEt1dk1kZXBJVVRQc2ZBbVNWRFFHNllGNUdhYlo4SUllMEkzYk1jUjhpWWM2eEt0QTk2MkRNQy00VmtHTnRQYW5CM2dCMjVFUUl5azhLRktaSURpb0tncFhOQmdGcUtRV1lieC1MRVhfbl9DMmVF?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "6b0f2e70335d920b433f",
+      "title": "İÇİŞLERİ VE SAĞLIK BAKANLIKLARININ 2027 YILI BÜTÇELERİ TBMM GENEL KURULUNDA",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa3RiMndqdjRKcDdBUHZzSERDN3V3cmRjdEVPQVVia1IyQXBFbkRDUTd5THVtMzR5c3lqaS1uSzJSaVlXS3lCNFlidFV3clRjb0huNkxyOEtPTmpNU3hEWHF2Sk1Pa0dfWmcyMjFNMDgtNVQ4Q0F2NkJUXzZuZWFWRHViMEZjQQ?oc=5",
+      "published": "2026-12-10T07:12:09+03:00",
+      "source": "TBMM",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "TBMM",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNa3RiMndqdjRKcDdBUHZzSERDN3V3cmRjdEVPQVVia1IyQXBFbkRDUTd5THVtMzR5c3lqaS1uSzJSaVlXS3lCNFlidFV3clRjb0huNkxyOEtPTmpNU3hEWHF2Sk1Pa0dfWmcyMjFNMDgtNVQ4Q0F2NkJUXzZuZWFWRHViMEZjQQ?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "50ffea82a55ef3987367",
+      "title": "Oltacı Özgür neden olamıyor?",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY3BGd0hkNjRWbGVsVVJvbFpydElNcEpjNWV4NEJ2Skc4QkhEMTMyb0M4N1VpQy1tRVZ0d3NxX0tYVlpJcGxMZy1nUExRUFVtVTY5T2NLd3dDQ2RYbGE2NXNuYkpRdmhnSzVjVDNSMDdJcXl2ZDkyb0NVM0pIdnpRVVl4NFY?oc=5",
+      "published": "2026-12-10T07:10:24+03:00",
+      "source": "Gazete Oku",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Gazete Oku",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY3BGd0hkNjRWbGVsVVJvbFpydElNcEpjNWV4NEJ2Skc4QkhEMTMyb0M4N1VpQy1tRVZ0d3NxX0tYVlpJcGxMZy1nUExRUFVtVTY5T2NLd3dDQ2RYbGE2NXNuYkpRdmhnSzVjVDNSMDdJcXl2ZDkyb0NVM0pIdnpRVVl4NFY?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "210a9a045bd27a82672b",
+      "title": "Oltacı Özgür neden olamıyor?",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR19CQVVuNVExTlV4RDlocUpTU3dPTlk5R05MOVBuaFN6aDRpMTZfQXpDN3piczJnTU40S0p3dEw4bUFfVVJTdlJ3QWp0b1JuZWNPODZwUkJ1cGZUbHdMMi1oNXF5eTV0N2NmQVd5dkZndU45TFZ4OWtmelM4SWppNXdvdlVOLTg2RHdn0gGQAUFVX3lxTE0zMHNrQkgtTThEQXVNSV9mNi02NWVUVzVuYWZLMlI0N2FpcnpKcm5KV2RESGVxZ2JQNHphZFZpUDhLRFIyendGdk10QnY3blUzaG5kNV9CVm1hdG13NmJfUzgxdklfTFZoV3RQdzRIWkFTSTZYOHZkLWF0ZnVEQ3NUdm10MzFvcElwMGkybHVoVA?oc=5",
+      "published": "2026-12-10T07:02:51+03:00",
+      "source": "Sabah",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "zafer"
+      ],
+      "sources": [
+        {
+          "name": "Sabah",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQR19CQVVuNVExTlV4RDlocUpTU3dPTlk5R05MOVBuaFN6aDRpMTZfQXpDN3piczJnTU40S0p3dEw4bUFfVVJTdlJ3QWp0b1JuZWNPODZwUkJ1cGZUbHdMMi1oNXF5eTV0N2NmQVd5dkZndU45TFZ4OWtmelM4SWppNXdvdlVOLTg2RHdn0gGQAUFVX3lxTE0zMHNrQkgtTThEQXVNSV9mNi02NWVUVzVuYWZLMlI0N2FpcnpKcm5KV2RESGVxZ2JQNHphZFZpUDhLRFIyendGdk10QnY3blUzaG5kNV9CVm1hdG13NmJfUzgxdklfTFZoV3RQdzRIWkFTSTZYOHZkLWF0ZnVEQ3NUdm10MzFvcElwMGkybHVoVA?oc=5"
+        }
+      ],
+      "xUrl": null
+    },
+    {
+      "id": "07c891e575f3b23c94c1",
+      "title": "Bakan Rubio 'Bilmediğiniz şeyler var' diyerek açıkladı: Suriye ve İsrail bazı ortak tehditlere karşı iş birliği yaptı!",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQREpseTNWdEdMRlhMUzNZSnNJQ0VjVWl0SG9VMUdjV3o2SEU0VlVidDhTckJpV1pkY1FveGJMd3I2VjVYcjB4NlJaUmhDejRIWDRGZWtVdUlpUmhaSFFwN0g4THVsNGtCdEt1VkY3VlFUbFh1bzBZUWQtRGh0dXRhSTRxM2o5N2dZcHpVYTk0RnBGTkhaSUJKME9mX3kwbmltaEpTWG44cDlVRDl5VTFRNzJvckpQWk9PS3JyeW52TlUxRzNQa0wyRjFGekhfMjV1N1F1S1RvcFRiaXBqSFVJ?oc=5",
+      "published": "2026-12-10T06:44:23+03:00",
+      "source": "Nefes Gazetesi",
+      "summary": "",
+      "summaryLimited": true,
+      "image": "",
+      "categories": [
+        "turkiye"
+      ],
+      "sources": [
+        {
+          "name": "Nefes Gazetesi",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQREpseTNWdEdMRlhMUzNZSnNJQ0VjVWl0SG9VMUdjV3o2SEU0VlVidDhTckJpV1pkY1FveGJMd3I2VjVYcjB4NlJaUmhDejRIWDRGZWtVdUlpUmhaSFFwN0g4THVsNGtCdEt1VkY3VlFUbFh1bzBZUWQtRGh0dXRhSTRxM2o5N2dZcHpVYTk0RnBGTkhaSUJKME9mX3kwbmltaEpTWG44cDlVRDl5VTFRNzJvckpQWk9PS3JyeW52TlUxRzNQa0wyRjFGekhfMjV1N1F1S1RvcFRiaXBqSFVJ?oc=5"
+        }
+      ],
+      "xUrl": null
+    }
+  ],
+  "xEnabled": false
+}
